@@ -1,0 +1,172 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T01:03:58.402780+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. Wow, November 30th already. I really need this coffee today.",
+      "ja": "おはようございます、サラさん。もう11月30日か。今日は本当にコーヒーが必要だ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex. Yes, the last day of November. I'm on my second cup of tea.",
+      "ja": "おはよう、アレックス。ええ、11月の最終日ね。私はもうお茶2杯目だけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Tea... yeah. So, it's The Daily Tanu-chan Show today, too. I almost forgot.",
+      "ja": "お茶ね…うん。そういえば、今日も『The Daily Tanu-chan Show』ですね。忘れかけてた。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Don't tell anyone.",
+      "ja": "誰にも言わないでね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Never. It's really cold out, isn't it? My hands were freezing on the train.",
+      "ja": "もちろんです。外は本当に寒いですね。電車の中で手が凍えそうだった。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It is. But the weather today is actually mainly clear. High of 13.8 degrees Celsius, low of 3.7. And no rain at all.",
+      "ja": "そうね。でも今日の天気はほとんど晴れよ。最高気温は13.8度、最低は3.7度。そして雨はゼロ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "No rain is good. My little one seems to know when I just put laundry out. Always calls for a cloudburst.",
+      "ja": "雨が降らないのは良いですね。うちの子は、僕が洗濯物を外に干したタイミングをいつも知ってるみたいで。必ず豪雨を呼ぶんだ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "They have a knack for it.",
+      "ja": "そういう才能があるのよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. Did you see the news about Akihabara? They're cracking down on maid cafe promotional 'tactics'. What are 'tactics'?",
+      "ja": "ええ。秋葉原のニュース見ました？メイドカフェのプロモーション『tactics』を取り締まるって。この『tactics』って何ですか？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Tactics are like the specific methods or strategies they use to get customers. Their way of doing things.",
+      "ja": "タクティクスっていうのは、顧客を獲得するために使う具体的な方法や戦略のことね。やり方、って感じかしら。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, okay. So, like standing in the street, I guess. I mean, it's not like that's going to change anything at my office. We just send emails.",
+      "ja": "ああ、なるほど。つまり、路上に立つとか、そういうことですね。まあ、僕の会社ではそんなことしないだろうけど。僕らはメールを送るだけだし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's probably for the best.",
+      "ja": "それが一番いいでしょうね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "What else is new? Oh, TEPCO is integrating some of their units?",
+      "ja": "他に何かニュースは？あ、東電が部署を統合するんですか？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Yes, for decommissioning Fukushima nuclear plants and handling compensation. As early as next year.",
+      "ja": "ええ、福島原発の廃炉と賠償を担当する部門をね。早ければ来年にも。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. I feel like I read this every year, some kind of integration. It never really changes much, does it? Just more meetings, usually.",
+      "ja": "そうですね。毎年、何か統合の話を読んでる気がします。あまり変わらないですよね？たいてい会議が増えるだけだし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "...yeah.",
+      "ja": "…ええ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "There was also a survey finding that 83% of people felt a psychological strain supporting mentally ill relatives.",
+      "ja": "それから、精神疾患のある親族を支える家族の83%が精神的負担を感じているという調査結果もあったわね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Wow, 83% is really high. That's tough. I didn't know it was that common, but it makes sense.",
+      "ja": "うわ、83%はかなり高いですね。それは大変だ。そんなに多いとは知らなかったけど、納得できるな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's a heavy burden for many families.",
+      "ja": "多くの家族にとって重い負担ね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Definitely. Oh, I just remembered! Today is Hon Mirin Day, isn't it? いいみりん.",
+      "ja": "本当に。あ、今思い出した！今日は本みりんの日ですよね？ いいみりん、で。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's right. November 30th. It's the perfect time to think about mirin, with hot pots and Osechi coming up for the end of the year.",
+      "ja": "そうよ。11月30日。年末に向けて鍋物やおせち料理なんかがあるから、みりんについて考えるのにぴったりの時期ね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, my wife always uses it for everything. It really makes things taste good. I always mean to help more with cooking, but then I... I always procrastinate.",
+      "ja": "ええ、妻がいつも何にでも使ってますね。本当に美味しくなる。いつも料理をもっと手伝おうと思うんだけど、つい…いつも『procrastinate』しちゃうんです。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Procrastinate means you put things off. You delay doing something you should do.",
+      "ja": "プロクラスティネイトっていうのは、物事を先延ばしにすること。やるべきことを後回しにするってことね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, that's me exactly. Always thinking I have more time than I do. Especially with the baby, suddenly it's 10 PM. Anyway, I should try to use more mirin. For good meals.",
+      "ja": "ああ、まさに僕だ。いつも時間があると思いすぎてしまう。特に子供がいると、あっという間に夜10時だし。とにかく、僕ももっとみりんを使ってみようかな。美味しい料理のために。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I made some chicken and vegetable stew with mirin over the weekend. Good for meal prep. Just heated it up last night.",
+      "ja": "週末に鶏肉と野菜の煮物を作ったのよ、みりんを使って。作り置きにいいの。昨晩温め直しただけだから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, that sounds delicious. And smart. Maybe I should stop procrastinating and try that. My wife would be happy.",
+      "ja": "おお、それは美味しそうですね。そして賢い。僕も先延ばしをやめて、それを試すべきかな。妻も喜ぶだろうし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's a good plan.",
+      "ja": "いい計画ね。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Mainly clear",
+      "temp_max": 13.8,
+      "temp_min": 3.7,
+      "rain_probability": 0
+    },
+    "news": [
+      {
+        "title": "TEPCO to integrate Fukushima nuclear decommissioning, compensation units",
+        "summary": "Tokyo Electric Power Company Holdings Inc plans to integrate its units for decommissioning its Fukushima nuclear power plants with a division handling compensation and reconstruction as early as…",
+        "link": "https://japantoday.com/category/national/update1-tepco-to-integrate-fukushima-nuclear-decommissioning-compensation-units"
+      },
+      {
+        "title": "Japan survey finds 83% feel strain supporting mentally ill relatives",
+        "summary": "A total of 83.2 percent of respondents to a survey about family members suffering from mental illnesses felt a psychological strain from supporting their relatives with such illnesses,…",
+        "link": "https://japantoday.com/category/national/japan-survey-finds-83-feel-strain-supporting-mentally-ill-relatives"
+      },
+      {
+        "title": "Tokyo’s Akihabara plans crackdown on maid cafe promotional tactics",
+        "summary": "Tokyo’s Akihabara neighborhood is famous for three things: anime, video games and maid cafes. That third element, though, might be becoming less conspicuous soon, at least in terms…",
+        "link": "https://japantoday.com/category/national/akihabara-plans-crack-down-on-maid-cafe-promotional-tactics"
+      }
+    ],
+    "wikipedia": {
+      "title": "本みりんの日",
+      "description": "11（いい）30（みりん）の語呂あわせと、年末は鍋物や煮物、おせち料理など「本みりん」の最需要期であり「本みりん」の良さを知る最適な時期として全国味淋協会が制定。"
+    }
+  }
+}
