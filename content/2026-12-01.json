@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:49:43.769688+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. December 1st, 2026. Can you believe it’s already December?",
+      "ja": "おはようございます、サラさん。2026年12月1日。もう12月なんて信じられます？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Good morning, Alex. I know. This year went by so fast. It’s a bit chilly today, isn't it?",
+      "ja": "おはよう、アレックス。本当にね。今年はあっという間だったわ。今日は少し肌寒いね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Definitely. I really need this coffee to get going. And by the way, this is The Daily Tanu-chan Show.",
+      "ja": "そうですね。このコーヒーがないと始まらないです。ちなみに、こちらは『ザ・デイリー・タヌちゃんショー』です。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I’ve got my tea. Ready to go. So, first up from NHK World News, Sony's Aibo robot dogs are apparently all about companionship, not chores.",
+      "ja": "私はお茶よ。さあ、始めましょう。まず、NHKワールドニュースからだけど、ソニーのロボット犬Aiboは、家事じゃなくて仲間であること、がコンセプトらしいわね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, Aibo! I remember those. So they just… hang out? My kid would probably love one. Or try to eat it.",
+      "ja": "ああ、Aibo！あれ、懐かしいですね。ただ…一緒にいるだけなんですか？うちの子はきっと喜ぶでしょうね。あるいは、食べようとするか。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "They're meant to be like family members. Not a vacuum cleaner.",
+      "ja": "家族の一員のように扱われるものよ。掃除機じゃないわ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. So their purpose is, what, pretty unambiguous? Just to be cute?",
+      "ja": "なるほど。じゃあ、その目的は、かなりアンビギュアス、というか？ただ可愛いだけ、みたいな？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Yes, pretty much. Clear and direct. Just to be a companion.",
+      "ja": "そう、その通り。明確で直接的よ。ただの仲間としてね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Huh. I wonder if they'll ever teach them to bring me my coffee. Probably not.",
+      "ja": "へえ。いつかコーヒーを持ってきてくれるように教えたりしないんですかね。無理か。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Probably not. And speaking of making things beautiful, Hiroko Machida's academy is launching interior art with digital reproductions of Japan's national treasures.",
+      "ja": "無理でしょうね。美しいものを作る話だけど、町田ひろ子アカデミーが、日本の国宝をデジタル複製したインテリアアートを発表するそうよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, that sounds classy. Like, you can have a famous painting without actually having a famous painting. I wonder if it looks real.",
+      "ja": "お、それは上品ですね。本物の名画を持っていなくても、名画があるように見せられると。本物に見えるのかな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "They're high-quality digital prints. So, very clear, I imagine.",
+      "ja": "高精細なデジタルプリントらしいわ。だから、とても鮮明でしょうね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Hmm. I need to get some art for the baby's room, maybe. Not national treasures, though. Just, like, a cute bear or something.",
+      "ja": "うーん。うちの子の部屋にも何かアートが必要かな。国宝じゃなくて、可愛いクマとかですけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I’m sure they'd appreciate that. Next, there's a story about Keisuke Unosawa, a designer who makes ordinary things extraordinary. He didn't go to a fancy design school or anything.",
+      "ja": "きっと喜ぶわよ。次は、宇野澤啓介さんというデザイナーの話ね。彼は普通のものを非凡なものに変える人よ。有名デザイン学校を出たわけでもないの。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, that's cool. I like that. It feels like sometimes to do something good, you need all these big qualifications. For me, trying to learn new skills at work feels pretty daunting sometimes.",
+      "ja": "お、いいですね。そういうの好きです。何か良いことをしようと思うと、いつもすごい資格とかが必要な気がして。僕にとって、仕事で新しいスキルを学ぶのは、時々とてもドーティングに感じられます。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Yes, it can be intimidating. Like a big challenge.",
+      "ja": "ええ、それは威圧的に感じられることもあるわね。大きな課題のように。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Exactly. Like where do you even start, you know? Anyway, speaking of big challenges... I just want a really good bowl of ramen right now. Like, a super rich tonkotsu broth. I've been thinking about it since 3 AM.",
+      "ja": "まさにそれです。どこから手をつければいいのか、ってなりますよね。それはさておき、大きな課題といえば…今、すごく美味しいラーメンが食べたいです。超濃厚な豚骨スープの。朝3時からずっと考えてるんです。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "3 AM? Is the baby okay?",
+      "ja": "朝3時？赤ちゃんは大丈夫なの？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, he's fine. He actually slept through. I didn't. Just, you know, my brain was running. Sometimes I get this light insomnia now.",
+      "ja": "ええ、大丈夫です。実際はぐっすり寝てました。僕が寝てなかったんです。ただ、なんていうか、頭がフル回転しちゃって。最近、軽いインソムニアになることがあるんです。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Ah, trouble sleeping. Waking up and staying awake.",
+      "ja": "ああ、不眠ね。一度目が覚めると、そのまま眠れなくなる状態のことよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. It's like I'm always half-awake, even when I'm asleep. It's wild. Oh, actually, I just remembered. December 1st. You know what today is? It's Eiga no Hi. Cinema Day.",
+      "ja": "そうなんです。寝てても半分起きてるみたいな感じで。変な感じです。あ、そうだ、今思い出したんですけど。12月1日。今日が何の日か知ってますか？映画の日なんですよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Is that like, for movies?",
+      "ja": "それは、映画に関する日かしら？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, exactly. Apparently, it's to commemorate the first public film showing in Japan back in 1896. They made it a special day in 1956.",
+      "ja": "はい、その通りです。どうやら、1896年に日本で初めて映画が一般公開されたことを記念して、1956年に特別な日として制定されたらしいです。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's a long time ago. I guess movies have changed a lot since then.",
+      "ja": "随分昔の話ね。それから映画も大きく変わったでしょうね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Definitely. My little one probably won't even know what a movie theater is by the time he's grown up. Everything's streaming now.",
+      "ja": "間違いなく。うちの子が大きくなる頃には、映画館が何なのかさえ知らないかもしれませんね。今や全部ストリーミングですから。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "My kids still like going to the cinema. For the big blockbusters, anyway.",
+      "ja": "私の子供たちはまだ映画館に行くのが好きよ。大作映画の時は特にね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That's true. Nothing beats a huge screen for those. Anyway, I think that's all for today. Thanks for joining me, Sarah.",
+      "ja": "そうですね。そういうのはやっぱり大画面が一番です。というわけで、今日はここまでかな。サラさん、ありがとうございました。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You're welcome, Alex. See you next time.",
+      "ja": "どういたしまして、アレックス。また次回ね。"
+    }
+  ],
+  "sources": {
+    "news": [
+      {
+        "title": "Sony's dog robot can't do chores but offers companionship",
+        "summary": "The people at Sony don’t use words like “product” or “reboot” when they talk about Aibo, the Japanese electronics and entertainment company’s robotic dog.\nAibo robots, which first…",
+        "link": "https://japantoday.com/category/national/sony%27s-dog-robot-can%27t-do-chores-but-offers-companionship"
+      },
+      {
+        "title": "Hiroko Machida brings Japan’s national treasures in focus with high-quality digital reproduction",
+        "summary": "The Machida Hiroko Interior Coordinator Academy, a leading interior design college and architecture practise, is launching a range of interior art featuring Japan’s most treasured artworks. The academy…",
+        "link": "https://japantoday.com/category/features/hiroko-machida-brings-japans-national-treasures-in-focus-with-high-quality-digital-reproduction"
+      },
+      {
+        "title": "Making the ordinary extraordinary with Keisuke Unosawa",
+        "summary": "The story of Keisuke Unosawa’s design career is far from ordinary. You won’t find skills developed at a prestigious design school or an expensive intern program abroad; there…",
+        "link": "https://japantoday.com/category/features/making-the-ordinary-extraordinary-with-keisuke-unosawa"
+      }
+    ],
+    "wikipedia": {
+      "title": "映画の日",
+      "description": "1896年、日本で初めて映画が一般公開されたことを記念して、1956年、映画産業団体連合会が制定。"
+    }
+  }
+}
