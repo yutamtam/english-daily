@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T15:24:47.976948+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex. December 2nd already.",
+      "ja": "おはよう、アレックス。もう12月2日だね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Morning. Yeah, time's moving too fast. I need this coffee so bad.",
+      "ja": "おはようございます。本当ですね、時間が経つのが早すぎます。このコーヒーがどうしても必要でした。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "How's the little one sleeping?",
+      "ja": "下の子の寝つきはどう？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "About the same. Waking up twice a night like clockwork. I'm running on fumes.",
+      "ja": "相変わらずです。時計みたいに夜中に2回起きるんですよ。もうエネルギーが切れかけてます。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It gets better. Eventually.",
+      "ja": "そのうち楽になるよ。いつかね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That's what everyone says. Anyway, welcome to The Daily Tanu-chan Show. Let's look at the weather.",
+      "ja": "みんなそう言いますよね。それはそうと、ザ・デイリー・タヌチャン・ショウへようこそ。天気を見てみましょうか。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Overcast today in Tokyo. High of nineteen point five, low of nine point five.",
+      "ja": "今日の東京は曇り。最高気温が19.5度で、最低が9.5度。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "And the rain chance is only six percent. At least I don't need an umbrella.",
+      "ja": "それに降水確率はたったの6%か。少なくとも傘は要らなそうですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's a coat kind of day, though. Don't freeze out there.",
+      "ja": "でも、コートを着るような一日だよ。外で凍えないようにね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I checked the news this morning while waiting for the kettle. Princess Aiko turned twenty-five.",
+      "ja": "今朝、ヤカンが沸くのを待ちながらニュースを見たんですけど、愛子さまが25歳になられたんですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Time flies. She's been taking on a lot more official duties this past year.",
+      "ja": "時が経つのは早いね。この1年、公務をかなり増やされているみたい。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I can't imagine having my whole life recorded like that. Also, there was something about a new giant Gundam statue coming to Tokyo.",
+      "ja": "あんなふうに自分の人生のすべてを記録されるなんて想像できないなあ。あと、東京に新しい巨大なガンダムの像ができるっていう記事もありました。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Another one? Where?",
+      "ja": "また？どこに？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Didn't catch the exact spot, just that it's happening this fall. It said fans had a **penchant** for that kind of thing.",
+      "ja": "正確な場所までは見てないんですけど、今秋にできるって。ファンにはそういうものに対する「偏愛（ペンチャント）」があるって書いてありました。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "A penchant. That just means a strong liking for something.",
+      "ja": "ペンチャントね。それは単純に、何かがすごく好きだっていう意味だよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, got it. A penchant for giant robots. That makes sense.",
+      "ja": "ああ、なるほど。巨大ロボットへの偏愛ね。それは納得です。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "There was also an article about college students comparing anime high school to real life.",
+      "ja": "あと、大学生がアニメの高校と現実を比較している記事もあったね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, I read that. They said real high school has way less drama on the roof at sunset.",
+      "ja": "あ、それ読みました。現実の高校では、夕暮れの屋上であんなドラマチックなことはまず起きないって言ってましたね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Obviously. Real teenagers are just tired and trying to buy convenience store bread between classes.",
+      "ja": "当たり前でしょ。本当の十代はただ疲れてて、授業の合間にコンビニのパンを買おうとしているだけだから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "So true. Speaking of calendar stuff, today is the International Day of Persons with Disabilities, set by the UN.",
+      "ja": "本当にそうですね。カレンダーの話で言うと、今日は国連が制定した国際障害者デーですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Right. A day to focus on promoting social participation for people with disabilities.",
+      "ja": "そうだね。障害を持つ人々の社会参加をさらに促進することに重点を置く日。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "It's easy to just get caught up in office work and daily commuting, so it's a good reminder to think about making things accessible for everyone.",
+      "ja": "仕事や毎日の通勤に追われがちだから、すべての人にとって利用しやすい環境づくりについて考えるいいきっかけになりますよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's not just about physical spaces, either. It's about how people communicate and work together.",
+      "ja": "物理的なスペースだけの話じゃないからね。どうやってコミュニケーションを取って、一緒に働くかっていうこと。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. We have a new guy in our section who uses a wheelchair, and at first, everyone was acting a bit stiff, you know?",
+      "ja": "そうですね。うちの部署に車椅子を使う新しい人が入ってきたんですけど、最初はみんなちょっと身構えちゃって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "And now?",
+      "ja": "で、今は？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Now we just argue about spreadsheet formulas like normal. Which is probably how it should be.",
+      "ja": "今は普通に表計算の数式について言い争ってますよ。それが本来あるべき姿なんでしょうね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Normalization. That's the goal.",
+      "ja": "当たり前のことだね。それが目標だよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. Well, I should probably finish this coffee before my first meeting.",
+      "ja": "ですね。さて、最初のミーティングの前にこのコーヒーを飲み干さないと。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Go ahead. Try not to spill it on your keyboard this time.",
+      "ja": "どうぞ。今度はキーボードにこぼさないようにね。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Overcast",
+      "temp_max": 19.5,
+      "temp_min": 9.5,
+      "rain_probability": 6
+    },
+    "news": [
+      {
+        "title": "Princess Aiko turns 25; official duties expanded over past year",
+        "summary": "Princess Aiko, the only child of Emperor Naruhito and Empress Masako, turned 25 on Tuesday, having spent the year devoting herself to her expanded official duties, according to…",
+        "link": "https://japantoday.com/category/national/princess-aiko-turns-25"
+      },
+      {
+        "title": "Japanese college students share four ways anime high school is different from real high school",
+        "summary": "Compared to other forms of media, Japanese animation has always had a penchant for teenage protagonists, and the rising popularity of slice-of-life-genre anime means that every TV season…",
+        "link": "https://japantoday.com/category/features/japanese-college-students-share-four-ways-anime-high-school-is-different-from-real-high-school"
+      },
+      {
+        "title": "Tokyo getting new giant Gundam robot statue this fall",
+        "summary": "Fans of Japanese animation, robots, and awesome sightseeing attraction in general were saddened in December by the sudden news that the life-size statue of anime mecha Gundam would…",
+        "link": "https://japantoday.com/category/features/tokyo-getting-new-giant-gundam-robot-statue-this-fall"
+      }
+    ],
+    "wikipedia": {
+      "title": "国際障害者デー",
+      "description": "国連が制定した国際デー。障害を持つ人々の社会参加をいっそう促進させるため、この国際デーに重点を置くよう呼びかける。"
+    }
+  }
+}
