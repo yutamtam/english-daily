@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T20:03:38.966258+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. It's December 3rd already. This year is just flying by.",
+      "ja": "おはようございます。もう12月3日ですね。一年が本当にあっという間です。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex. You need that coffee, I can tell.",
+      "ja": "おはよう、アレックス。そのコーヒー、絶対必要そうだね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I really do. The baby was up three times last night. I'm running on fumes.",
+      "ja": "本当にそうなんです。昨夜は赤子が3回も起きて、気力だけで動いてます。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Well, the weather is nice today, at least. Clear skies, but it's getting chilly.",
+      "ja": "まあ、今日の天気は少なくともいいわよ。晴れてるけど、寒くなってきたね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, it's supposed to reach about fourteen degrees, but lows are dropping to eight. Winter is finally here.",
+      "ja": "そうですね、最高気温は14度くらいまで上がるらしいですけど、最低は8度まで下がりますし。やっと冬って感じですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I walked through the park this morning. The trees are practically bare now.",
+      "ja": "今朝、公園を通ってきたんだけど、木の葉がすっかり落ちちゃってたわ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "By the way, did you see the news about UNESCO? Japanese calligraphy is officially on the list now.",
+      "ja": "そういえば、ユネスコのニュース見ました？日本の書道が正式にリストに載ったんですよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Shodo, yes. It's nice to see traditional things get recognized globally like that.",
+      "ja": "書道ね。そうやって伝統的なものが世界的に認められるのはいいことよね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Definitely. Though I doubt it's going to improve my handwriting at work. My boss still complains he can't read my notes.",
+      "ja": "ですね。まあ、だからって仕事の僕の字がきれいになるわけじゃないですけど。上司にはまだメモが読めないって文句言われますよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Maybe you should practice more.",
+      "ja": "もう少し練習したらどうなの。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. Between changing diapers and endless meetings, I'll get right on that.",
+      "ja": "そうですね。おむつ替えと終わらない会議の合間に、すぐやりますよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "And speaking of culture mixing, did you see that article about ukiyo-e tarot cards?",
+      "ja": "文化の混ざり合いといえば、浮世絵のタロットカードについての記事を見た？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, those looked pretty cool, actually. But then I saw another article about a Gucci fan shaped like an owl. It cost a ridiculous amount of money. Who buys that stuff?",
+      "ja": "ええ、あれは結構かっこよかったですね。でもそのあと、フクロウの形をしたグッチの扇子についての記事を見て。とんでもない値段でしたよあんなの。誰が買うんですかね？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "People with more money than sense, usually. It's just a status symbol.",
+      "ja": "常識よりお金を持ってる人たちじゃない？ただのステータスシンボルよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I buy my clothes at Uniqlo during a sale. I can't wrap my head around spending thousands on a fan.",
+      "ja": "僕は服はユニクロのセールの時に買ってますからね。扇子に何千ドルもかけるなんて、頭が追いつかないです。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Wrap your head around? That's a good idiom. It just means to understand something difficult or surprising.",
+      "ja": "頭が追いつかない、ね？いいイディオムじゃない。難しかったり驚いたりする物事を理解するって意味よ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, right. I can't wrap my head around luxury prices. Exactly.",
+      "ja": "あ、なるほど。高級ブランドの値段は理解できない、ってことですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Precisely. And by the way, do you know what today is historically?",
+      "ja": "その通り。ところで、歴史的に今日は何の日か知ってる？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, I checked the calendar. It's Serum Therapy Day, right? Because of Kitasato Shibasaburo.",
+      "ja": "あ、カレンダーで見ましたよ。血清療法の日ですよね？北里柴三郎のおかげで。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's right. Back in 1890, he and Emil von Behring discovered serum therapy for tetanus and diphtheria.",
+      "ja": "その通りよ。1890年に彼とエミール・ベーリングが破傷風とジフテリアの血清療法を発見した日ね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "It's amazing how much medical science has advanced since then. We take vaccines for granted now.",
+      "ja": "その頃から医療ってすごく進歩したんですね。今じゃワクチンがあって当たり前になってますけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "We do. My kids complain about getting flu shots every year, but it's nothing compared to what people faced in the past.",
+      "ja": "そうね。うちの子たちも毎年インフルエンザの予防接種で文句言ってるけど、昔の人たちが直面してたことに比べたら何でもないわよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Teenagers still complain about shots?",
+      "ja": "高校生になっても注射で文句言うんですか？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "They complain about everything, Alex. It's their full-time job.",
+      "ja": "何にでも文句言うわよ、アレックス。それが彼らの本職だから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Fair enough. Well, welcome to The Daily Tanu-chan Show, everyone. Let's try to survive another clear, chilly Tuesday.",
+      "ja": "確かにそうですね。さて皆さん、ザ・デイリー・タヌちゃん・ショーへようこそ。今日も晴れて寒い火曜日を何とか乗り切りましょう。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Grab that second cup of coffee, Alex. You'll need it.",
+      "ja": "2杯目のコーヒー飲みなさいよ、アレックス。必要になるんだから。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Clear sky",
+      "temp_max": 14.5,
+      "temp_min": 8.2,
+      "rain_probability": 0
+    },
+    "news": [
+      {
+        "title": "Japanese calligraphy approved as UNESCO intangible cultural heritage",
+        "summary": "A UNESCO committee decided Tuesday to add Japanese calligraphy, known as shodo, to its Intangible Cultural Heritage list, providing a boost to Japan's efforts to promote the traditional…",
+        "link": "https://japantoday.com/category/national/japanese-calligraphy-approved-as-unesco-intangible-cultural-heritage"
+      },
+      {
+        "title": "Beautiful ukiyo-e tarot cards are East-meets-West in more ways than one",
+        "summary": "Although the history of tarot cards stretches back to at least the 15th century, the popular divination tools didn’t become well-known in Japan until after World War II.…",
+        "link": "https://japantoday.com/category/features/beautiful-ukiyo-e-tarot-cards-are-east-meets-west-in-more-ways-than-one"
+      },
+      {
+        "title": "Gucci’s Japanese-style 'owl fan' is kind of cute, and also baffling expensive",
+        "summary": "As someone who buys most of his clothing at always-affordable Uniqlo, and usually when there’s a sale going on, I have to admit that some of the finer…",
+        "link": "https://japantoday.com/category/features/guccis-japanese-style-owl-fan-is-kind-of-cute-and-also-baffling-expensive"
+      }
+    ],
+    "wikipedia": {
+      "title": "破傷風血清療法の日",
+      "description": "1890（明治23）年のこの日、北里柴三郎とエミール・ベーリングが、破傷風とジフテリアの血清療法を発見したことから。"
+    }
+  }
+}
