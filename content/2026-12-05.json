@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T01:30:31.062698+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. It's December 5th, 2026. Welcome to The Daily Tanu-chan Show.",
+      "ja": "おはようございます。2026年12月5日です。「ザ・デイリー・タヌちゃん・ショー」へようこそ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. You've got that look again. Coffee hasn't kicked in yet?",
+      "ja": "おはよう。またその顔してるね。まだコーヒーが効いてないの？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Not yet. I spilled half of it on my desk, too. Today's weather doesn't help either. It's totally overcast in Tokyo, high of 16, low of 5. No rain though.",
+      "ja": "まだだよ。おまけにデスクに半分こぼしちゃったし。今日の天気も冴えないね。東京はどん曇りで最高16度、最低5度。雨は降らないみたいだけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "At least it's not raining. Sixteen is not so bad if you're moving around.",
+      "ja": "雨が降らないだけマシだよ。動き回るなら16度ならそんなに悪くないし。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "True. Hey, I was reading some news earlier. Princess Aiko turned 25. Time flies, right?",
+      "ja": "確かにね。ねえ、さっきニュースを読んでたらさ、愛子さまが25歳になられたんだって。時が経つのは早いよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "She's been taking on a lot more official duties lately. It's quite something to watch someone grow up in the public eye like that.",
+      "ja": "最近は公務もかなり増えているみたいね。あんなふうに世間の目に晒されながら成長していくのを見るのは、なんだか感慨深いものがあるわね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I can't even imagine. My kid is just over a year and a half now, and I'm already tired just keeping them from eating random things off the floor.",
+      "ja": "想像もつかないよ。うちの子なんてまだ1歳半を過ぎたばかりだけど、床にある変なものを口に入れないように見張ってるだけで疲れるもん。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Just wait till they're teenagers. You'll miss the floor phase.",
+      "ja": "十代になるまで待ってごらん。床のものを拾う時期が懐かしくなるから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Don't say that. Anyway, there was another weird news story about ukiyo-e tarot cards.",
+      "ja": "そんなこと言わないでよ。そういえば、浮世絵のタロットカードについての変なニュースもあったな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Ukiyo-e tarot? That sounds like a fascinating mix of styles.",
+      "ja": "浮世絵のタロット？なんだか面白い組み合わせね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Wait, fascinating? Is that a word I should know?",
+      "ja": "待って、「fascinating（魅惑的な）」って、私が知るべき単語かな？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, it just means really interesting or charming. Like, way better than just saying 'nice'.",
+      "ja": "ああ、すごく面白いとか魅力的って意味だよ。「いいね」って言うよりずっといい感じの表現かな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Got it. Thanks. So, tarot cards from the 15th century mixed with Japanese art?",
+      "ja": "なるほど、ありがとう。で、15世紀のタロットカードと日本の美術が混ざってるわけ？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, apparently they didn't become popular in Japan until after the war, but now people make these incredible custom decks.",
+      "ja": "そう。日本では戦後になってから広まったらしいんだけど、今ではすごい特製のカードを作る人がいるんだって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That actually sounds pretty cool. I'd look at those.",
+      "ja": "それは結構面白そうね。ちょっと見てみたいな。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "And there was an article about Japanese kanji, too. One super simple kanji with five different pronunciations. Makes my head hurt just thinking about it.",
+      "ja": "あと、漢字についての記事もあったよ。たった一つの簡単な漢字に5つの読み方があるんだって。考えるだけで頭が痛くなるよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's just how the language works. You deal with it every day without noticing.",
+      "ja": "そういう言語の仕組みなんだから仕方ないでしょ。普段は意識しないで毎日使ってるじゃない。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I know, but seeing it explained in an article makes it look impossible. I'm glad I don't have to study Japanese from scratch.",
+      "ja": "わかってるけど、記事で解説されてるのを見ると無理ゲーに思えてさ。ゼロから日本語を勉強しなくてよかったよ、本当に。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Well, you survived this far. Time to finish your coffee before it gets cold.",
+      "ja": "まあ、ここまで何とか生き延びてきたんだからいいじゃない。冷めないうちにコーヒー飲み切っちゃいなよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. Back to work.",
+      "ja": "そうだね。仕事に戻るとするか。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Overcast",
+      "temp_max": 16.1,
+      "temp_min": 5.2,
+      "rain_probability": 4
+    },
+    "news": [
+      {
+        "title": "Princess Aiko turns 25; official duties expanded over past year",
+        "summary": "Princess Aiko, the only child of Emperor Naruhito and Empress Masako, turned 25 on Tuesday, having spent the year devoting herself to her expanded official duties, according to…",
+        "link": "https://japantoday.com/category/national/princess-aiko-turns-25"
+      },
+      {
+        "title": "Beautiful ukiyo-e tarot cards are East-meets-West in more ways than one",
+        "summary": "Although the history of tarot cards stretches back to at least the 15th century, the popular divination tools didn’t become well-known in Japan until after World War II.…",
+        "link": "https://japantoday.com/category/features/beautiful-ukiyo-e-tarot-cards-are-east-meets-west-in-more-ways-than-one"
+      },
+      {
+        "title": "One simple kanji character in super-simple Japanese sentence has 5 different pronunciations",
+        "summary": "Most people will tell you that the most difficult thing about learning Japanese is dealing with kanji, the written characters originally imported from China. Not only are there…",
+        "link": "https://japantoday.com/category/features/one-simple-kanji-character-in-super-simple-japanese-sentence-has-5-different-pronunciations"
+      }
+    ],
+    "wikipedia": null
+  }
+}
