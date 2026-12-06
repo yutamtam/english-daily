@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T00:45:18.275234+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. December 6th, 2026. Welcome to The Daily Tanu-chan Show. Man, I need this coffee.",
+      "ja": "おはようございます、サラさん。2026年12月6日。『ザ・デイリー・タヌちゃん・ショー』へようこそ。いやー、このコーヒーがないと始まらないよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. Tea for me. And it's freezing out there.",
+      "ja": "おはよう。私はお茶。それにしても、外はすごく冷え込んでるね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right? It's just a miserable drizzle. High is barely 19, and the low is 8.4 with a hundred percent chance of rain all day.",
+      "ja": "でしょ？嫌な感じの霧雨だよ。最高気温はかろうじて19度で、最低は8.4度。一日中、降水確率100%だって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Better than snow, I suppose. Just wear a good coat.",
+      "ja": "雪よりはマシなんじゃない。ちゃんとしたコートを着ていけばいいさ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I tried, but the baby spit up on my good jacket right as I was leaving. I smell like warm milk.",
+      "ja": "そうしたかったんだけど、家を出る直前に赤ん坊が僕のお気に入りのジャケットにミルクを吐き出しちゃってさ。あったかい牛乳の匂いがするよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Ah, the joys of parenting. My kids are teenagers now, so at least they don't do that. They just ignore me instead.",
+      "ja": "ああ、育児の醍醐味ね。うちの子たちはもうティーンエイジャーだから、少なくともそんなことはしないわよ。代わりに私の言うことを無視するだけだけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I'd take being ignored over sour milk smell. By the way, did you see the news this morning? A Tokyo hotel settled a lawsuit with a Korean resident of Japan who wasn't allowed to stay there.",
+      "ja": "ミルクの酸っぱい匂いに比べたら無視される方がマシだな。ところで、今朝のニュース見た？東京のホテルが、宿泊を断られた在日韓国人の女性と和解したってやつ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I did. They reached a settlement for about 2.2 million yen on Friday.",
+      "ja": "見たわよ。金曜日に約220万円で和解が成立したんでしょ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That's not going to change at my office, obviously, but it's good to see things moving. Though, I feel like I read about similar cases every year.",
+      "ja": "もちろんうちの会社が変わるわけじゃないけど、物事が動いてるのは良いことだよね。でも、似たようなニュースは毎年読んでる気がするな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Well, awareness grows slowly. Speaking of culture, did you see the art news?",
+      "ja": "まあ、意識が変わるのには時間がかかるからね。文化といえば、アートのニュースは見た？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "You mean Hiroko Machida's academy making digital reproductions of Japan's national treasures?",
+      "ja": "町田ひろ子さんのアカデミーが日本の国宝をデジタルで高精度に複製するってやつ？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's the one. And there was another story about a long-lost painting in Fukagawa being found, putting ukiyoe back in the international spotlight.",
+      "ja": "それそれ。あと、深川で長年行方不明だった絵画が見つかって、浮世絵が再び国際的な注目を集めているっていう話題もあったね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ukiyoe... what does 'spotlight' mean in that sentence? Like, everyone is looking at it?",
+      "ja": "浮世絵か……その文の中の「スポットライト（spotlight）」ってどういう意味？みんなが見てるってこと？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Basically, yes. It just means getting a lot of public attention and interest.",
+      "ja": "基本的にはね。世間からたくさんの注目や関心を集めているってことよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, got it. Public attention. Makes sense. It's cool that old art gets rediscovered like that.",
+      "ja": "ああ、なるほど。世間の注目ね。納得。古い芸術がそんなふうに再発見されるのは面白いよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It is. Though the painting showed 25 courtesans preparing for a chilly day in Fukagawa. Looked freezing.",
+      "ja": "そうね。もっとも、その絵には深川の寒い日に備える25人の遊女が描かれていて、すごく寒そうだったけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Twenty-six courtesans, actually. The article said 26.",
+      "ja": "実は26人だよ。記事には26人って書いてあった。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "If you say so. You really read the details, don't you?",
+      "ja": "そうなんだ。細かいところまでよく読んでるのね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I read things when I'm half-asleep on the train. It keeps me awake. Then I start thinking about lunch, which is dangerous.",
+      "ja": "電車のなかで寝ぼけながら読んでるからね。目が覚めるんだよ。そのあとすぐお昼ご飯のことが頭に浮かんじゃって、それが危険なんだけどさ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Let me guess. Ramen?",
+      "ja": "当てるわよ。ラーメン？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Always. I've been thinking about this really rich tonkotsu broth all morning. My wife says I'm obsessed, but a good bowl fixes a rainy day.",
+      "ja": "いつだってそうさ。朝からすごく濃厚な豚骨スープのことばかり考えてるんだ。妻には取り憑かれてるって言われるけど、美味しい一杯があれば雨の日だって乗り切れるよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I'll stick to my tea. Anyway, we should probably get to work.",
+      "ja": "私はお茶にしておくわ。とにかく、そろそろ仕事に戻りましょうか。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. Back to the office. Stay dry out there, everyone.",
+      "ja": "そうだね。仕事に戻ろう。みんなも風邪をひかないように気をつけてね。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Dense drizzle",
+      "temp_max": 19.3,
+      "temp_min": 8.4,
+      "rain_probability": 100
+    },
+    "news": [
+      {
+        "title": "Tokyo hotel, Korean resident of Japan reach settlement over stay refusal",
+        "summary": "A hotel operator settled on Friday a 2.2 million yen damages lawsuit filed by a Korean resident of Japan who said she was denied accommodation at a Tokyo…",
+        "link": "https://japantoday.com/category/national/tokyo-hotel-korean-resident-of-japan-reach-settlement-over-stay-refusal"
+      },
+      {
+        "title": "Hiroko Machida brings Japan’s national treasures in focus with high-quality digital reproduction",
+        "summary": "The Machida Hiroko Interior Coordinator Academy, a leading interior design college and architecture practise, is launching a range of interior art featuring Japan’s most treasured artworks. The academy…",
+        "link": "https://japantoday.com/category/features/hiroko-machida-brings-japans-national-treasures-in-focus-with-high-quality-digital-reproduction"
+      },
+      {
+        "title": "Long-lost painting’s rediscovery puts ukiyoe in international spotlight",
+        "summary": "It’s a chilly day for the ladies in Fukagawa, but none of them seems to mind the cold. The 26 courtesans in the painting are preparing for a…",
+        "link": "https://japantoday.com/category/features/long-lost-paintings-miraculous-rediscovery-puts-ukiyoe-in-international-spotlight"
+      }
+    ],
+    "wikipedia": null
+  }
+}
