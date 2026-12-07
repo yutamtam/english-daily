@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T00:54:39.636761+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. It's December 7th, 2026. Welcome to The Daily Tanu-chan Show.",
+      "ja": "おはようございます。2026年12月7日です。「デイリー・たぬちゃん・ショー」へようこそ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex. You look like you need that coffee.",
+      "ja": "おはよう、アレックス。そのコーヒーがすごく必要そうに見えるけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I do. It's raining outside, and my kid decided four in the morning was a great time to practice standing up.",
+      "ja": "うん、必要。外は雨だし、うちの子が朝の4時に「今から立つ練習をしよう」って決めたんだよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "They do that. The weather's not helping either. High of twelve point one, low of eleven point two, and one hundred percent chance of rain all day.",
+      "ja": "そういうことあるわね。天気も手伝ってくれないし。最高気温が12.1度で最低が11.2度、一日中雨の確率は100%だって。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "So basically, stay inside and drink coffee. Did you see the news this morning? A court near Osaka made a ruling about same-sex marriages from overseas.",
+      "ja": "つまり基本は、家の中にいてコーヒーを飲むってことだね。今朝のニュース見た？大阪の近くの裁判所で、海外での同性婚についての判決が出たんだって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Yeah. Lawyers are saying it's the first time a court in Japan has legally recognized a marriage between two women that happened abroad.",
+      "ja": "ええ。弁護士の話だと、海外で結婚した女性同士のカップルを日本の裁判所が法的に認めたのは初めてのケースらしいわ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That's a pretty big deal. Change usually takes forever in offices like mine, but things are shifting slowly, I guess.",
+      "ja": "それって結構すごいことだよね。僕の会社みたいなところじゃ変化なんていつになるか分からないけど、少しずつ動いてるんだな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Slowly, yes. Speaking of changes, did you hear about shodo?",
+      "ja": "ゆっくりね、確かに。変化と言えば、書道についてのニュースは聞いた？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Japanese calligraphy? No, what happened?",
+      "ja": "日本の書道？ううん、どうしたの？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "A UNESCO committee decided on Tuesday to add it to the Intangible Cultural Heritage list.",
+      "ja": "ユネスコの委員会が火曜日に、それを無形文化遺産リストに追加することを決めたのよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, that's cool. My grandmother used to make me practice writing New Year cards with a brush. My lines always looked like a spider fell in ink.",
+      "ja": "へえ、それはすごいね。うちのばあちゃんが、筆で年賀状を書く練習をさせようとしてさ。僕の線なんて、まるでクモがインクの中に落ちたみたいだったよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Well, it's getting global recognition now, so maybe your spider lines count as modern art.",
+      "ja": "まあ、今や世界的な評価を受けてるんだから、あなたのクモの線も現代アートとして認められるかもね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I doubt it. Also, I read something weird about Kobe city. They passed an ordinance for a tax on vacant apartments.",
+      "ja": "それはどうかな。それと、神戸市についての変なニュースも読んだよ。空き家に税金をかける条例が可決されたんだって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Ah, an ordinance. That means a local law made by the city government.",
+      "ja": "ああ、オーディナンスね。それは地方自治体が作った条例のことよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right, an ordinance. They want owners to sell or fix up empty places in the center of town. I guess there are too many empty homes just sitting there.",
+      "ja": "そう、条例ね。中心部にある空き家をオーナーに売ってもらったり、ちゃんと管理させたりしたいみたい。放置されてる家が多すぎるんだよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's a huge problem everywhere. People move to the cities, and older houses in neighborhoods just get left behind.",
+      "ja": "どこも大きな問題になってるわね。みんな街に出ていって、昔ながらの家がそのまま残されちゃうから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. My parents' old neighborhood is getting quieter every year. Sometimes I wonder what kind of town my kid will grow up in.",
+      "ja": "うん。両親の昔の家があるあたりも、年々静かになってるよ。うちの子が大きくなる頃、どんな街になってるんだろうって思うことあるな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Don't worry too much about it. Just get through today's rain first.",
+      "ja": "そんなに心配しなくていいんじゃない。まずは今日の雨を乗り切ることよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. Coffee cup is empty. Time to face the office.",
+      "ja": "そうだね。コーヒーカップも空になったし。会社に向かう時間だ。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Slight rain",
+      "temp_max": 12.1,
+      "temp_min": 11.2,
+      "rain_probability": 100
+    },
+    "news": [
+      {
+        "title": "Japan court recognizes overseas same-sex marriage in first-of-its-kind ruling, lawyers say",
+        "summary": "A court near Osaka has recognised two women married abroad as being legally wed, in what could be the first such ‌designation in Japan, the only Group of…",
+        "link": "https://japantoday.com/category/national/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say"
+      },
+      {
+        "title": "Japanese calligraphy approved as UNESCO intangible cultural heritage",
+        "summary": "A UNESCO committee decided Tuesday to add Japanese calligraphy, known as shodo, to its Intangible Cultural Heritage list, providing a boost to Japan's efforts to promote the traditional…",
+        "link": "https://japantoday.com/category/national/japanese-calligraphy-approved-as-unesco-intangible-cultural-heritage"
+      },
+      {
+        "title": "Kobe passes ordinance for tax on vacant apartments",
+        "summary": "Kobe city council has passed an ordinance for a tax on vacant apartments in the central area, hoping to improve management by encouraging owners to sell or put…",
+        "link": "https://japantoday.com/category/national/japan-city-passes-ordinance-for-tax-on-vacant-apartments"
+      }
+    ],
+    "wikipedia": null
+  }
+}
