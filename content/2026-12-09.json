@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T03:59:53.064841+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. It's December 9th, 2026. Welcome to The Daily Tanu-chan Show.",
+      "ja": "おはようございます。2026年12月9日です。「ザ・デイリー・タヌちゃん・ショー」へようこそ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. You look like you need that coffee.",
+      "ja": "おはよう。そのコーヒーがどうしても必要そうね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I can't start without it. Especially with this weather outside. Did you walk in the rain?",
+      "ja": "これがないと始まらないですよ。特に外のこの天気じゃ。雨の中歩いてきたんですか？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I had an umbrella. It's wet out there. Tokyo's sitting at twelve degrees for the high, dropping down to about eight. And a hundred percent chance of rain all day.",
+      "ja": "傘は持ってたよ。外は濡れるね。今日の東京は最高気温が12度で、最低が8度くらいまで下がるって。で、一日中降水確率100%だってさ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Great. Perfect day to run between client meetings with a broken umbrella.",
+      "ja": "最高ですね。壊れた傘を持ってクライアントの間を走り回るにはぴったりの一日だ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You should buy a new one. You've been using that same broken one for months.",
+      "ja": "新しいの買えばいいのに。その壊れた傘、もう何ヶ月も使ってるでしょ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "It still opens. Mostly. Anyway, I saw the news this morning while I was feeding the baby. Apparently, central Tokyo just broke an old record for annual rainfall. From 1938, of all years.",
+      "ja": "まだ開きますよ。だいたいね。それはそうと、今朝赤ちゃんにご飯をあげながらニュースを見たんだけどさ。どうやら、都心の年間降水量が古い記録を更新したらしいですよ。なんと1938年の記録だって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "1938? That's a long time ago. Figures, though. It feels like it's been raining nonstop this year.",
+      "ja": "1938年？かなり昔ね。でも、うなずけるわ。今年は雨がずっと降り続いてる気がするし。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right? That's not going to change at my office, though. We'll still be running through the puddles no matter what the weather agency says.",
+      "ja": "ですよね？でも、うちの会社じゃそんなの変わらないですけどね。気象庁が何と言おうと、僕らは相変わらず水たまりの中を走り回るんだから。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's just life in sales.",
+      "ja": "それが営業の仕事ってことよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Speaking of old things, there was another interesting article. Something about a long-lost painting putting ukiyoe in the international spotlight. Wait, what does ukiyoe mean again? I know the word, but my brain isn't working yet.",
+      "ja": "古いものと言えば、もう一つ面白い記事があったんです。忘れ去られていた絵画が発見されて、浮世絵が国際的な注目を集めているとか何とか。待って、ukiyoeってどういう意味だっけ？言葉は知ってるけど、まだ脳が動いてないや。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Woodblock prints from the Edo period. Pictures of the floating world.",
+      "ja": "江戸時代の木版画のことよ。浮世の絵ね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right, woodblock prints. The article said twenty-six courtesans were in this newly found painting, all getting ready for the cold in Fukagawa.",
+      "ja": "そうそう、木版画だ。その記事には、新しく見つかった絵の中に26人の遊女が描かれていて、みんな深川の寒さに備えて準備しているところだって書いてあった。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Courtesans in Fukagawa in winter. Sounds chilly.",
+      "ja": "冬の深川の遊女ね。寒そう。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Very. Makes me appreciate my warm apartment. And speaking of art, did you see the one about Kabuki? Apparently, there's a new version of 'Zatoichi' in Roppongi called the most accessible Kabuki ever. What does accessible mean in this context? Does it mean cheaper tickets?",
+      "ja": "本当に。暖かいアパートに感謝したくなりますよ。芸術といえば、歌舞伎の記事も見ました？六本木で「Zatoichi」の新しい歌舞伎があって、これまでで一番アクセシブルな歌舞伎だって。この文脈でのaccessibleってどういう意味ですか？チケットが安いってこと？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It means easy for regular people to understand. Not four hours of sitting there confused.",
+      "ja": "普通の人にわかりやすいってことよ。4時間座ってわけが分からなくなるやつじゃなくてね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, that helps. Because honestly, traditional plays can be a bit heavy for me. I fall asleep.",
+      "ja": "ああ、それなら助かる。正直、伝統芸能って僕にはちょっと重いんだよね。寝ちゃうし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You fall asleep everywhere. You fell asleep at my son's birthday party last month.",
+      "ja": "あなた、どこでも寝るじゃない。先月のうちの子の誕生パーティーでも寝てたし。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That was one time! And I was holding a plate of cake, so it was a very balanced nap.",
+      "ja": "あれは一度きりですよ！それにケーキの皿を持ったままだったから、すごくバランスの取れた昼寝でしたよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "If you say so. Anyway, we should probably get to work before the rain gets worse.",
+      "ja": "そういうことにしておくわ。とにかく、雨がひどくなる前に仕事に取り掛からないとね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. Back to the spreadsheets. Have a good day, everyone.",
+      "ja": "そうですね。スプレッドシートに戻ります。みなさん、良い一日を。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Stay dry out there.",
+      "ja": "風邪ひかないようにね。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Slight rain",
+      "temp_max": 12.0,
+      "temp_min": 8.1,
+      "rain_probability": 100
+    },
+    "news": [
+      {
+        "title": "Central Tokyo logs record annual rainfall in 2026",
+        "summary": "A record amount of rainfall has pounded central Tokyo in 2026, Japan's weather agency said on Tuesday, surpassing the previous high set in 1938.\nRainfall in the centre…",
+        "link": "https://japantoday.com/category/national/Central-Tokyo-logs-record-annual-rainfall-in-2026"
+      },
+      {
+        "title": "Long-lost painting’s rediscovery puts ukiyoe in international spotlight",
+        "summary": "It’s a chilly day for the ladies in Fukagawa, but none of them seems to mind the cold. The 26 courtesans in the painting are preparing for a…",
+        "link": "https://japantoday.com/category/features/long-lost-paintings-miraculous-rediscovery-puts-ukiyoe-in-international-spotlight"
+      },
+      {
+        "title": "‘Roppongi Kabuki Part II Zatoichi’ – the most accessible Kabuki ever",
+        "summary": "Great news! You don't have to sit down for four hours without having a clue as to what is going on watching Kabuki, one of Japan’s must-see traditional…",
+        "link": "https://japantoday.com/category/features/roppongi-kabuki-part-ii-zatoichi-the-most-accessible-kabuki-ever"
+      }
+    ],
+    "wikipedia": null
+  }
+}
