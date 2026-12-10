@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T08:01:40.599804+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. December 10th already.",
+      "ja": "おはようございます、サラさん。もう12月10日ですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. It really is. Time goes fast when it's freezing.",
+      "ja": "おはよう。本当にね。凍えるほど寒いと、時間が経つのが早いわ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, my coffee got cold on the desk before I even sat down. It's pouring outside too.",
+      "ja": "ええ、デスクに座る前にコーヒーが冷めちゃいましたよ。外も土砂降りだし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Tokyo weather today is pretty grim. High of eight degrees, and it's raining nonstop.",
+      "ja": "今日の東京の天気はかなりどんよりしてるわね。最高気温8度で、雨が降りっぱなしよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "One hundred percent chance of rain, yeah. I forgot my umbrella and had to buy one of those cheap plastic ones at the station. I've got like five of them at home now.",
+      "ja": "降水確率100%ですね。傘を忘れちゃって、駅で安いビニール傘を買うはめになりましたよ。家にもう5本くらいありますよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Everyone has a collection of those. It's a Tokyo tradition.",
+      "ja": "みんなあの傘が溜まっていくのよ。東京の伝統みたいなものね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Welcome back to The Daily Tanu-chan Show, by the way. I almost forgot to say it.",
+      "ja": "ところで、「ザ・デイリー・タヌチャン・ショー」へようこそ。言い忘れるところでした。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You always remember eventually. What's on the news today?",
+      "ja": "いつも最後には思い出すじゃない。今日のニュースは何があるの？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Well, I saw this article about people bumping into each other on the street because they're looking at their smartphones. Apparently it's causing a lot of tension.",
+      "ja": "ええと、スマホを見ながら歩いていて人とぶつかるっていう記事を見ましたよ。それが原因で結構ギスギスしてるみたいです。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Deliberate collisions, right? People are getting so frustrated with walkers who won't look up.",
+      "ja": "わざとぶつかるんでしょ？前を見ない歩行者に、みんなイライラしてるのよね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. I mean, I check my phone while walking sometimes too, but not on purpose to crash into someone. That's just malicious.",
+      "ja": "そうですね。まあ、僕も歩きながらスマホを見ることはありますけど、誰かに突撃するためにやってるわけじゃないです。それはさすがに悪質ですよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "People are just impatient. By the way, speaking of cards and games, did you see that tarot card story?",
+      "ja": "みんな余裕がないのよ。そういえば、カードやゲームといえば、あのタロカードの記事を見た？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, the ukiyo-e tarot cards? Mixing traditional Japanese art with Western divination. They looked pretty cool, actually.",
+      "ja": "ああ、浮世絵のタロットカードですか？日本の伝統芸術と西洋の占いが混ざってるやつ。結構かっこよかったですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "They're a nice mix, but tarot has a pretty long history. It dates back centuries.",
+      "ja": "いい組み合わせよね。でも、タロット自体はかなり歴史があるのよ。何世紀も前からのものだし。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, centuries. And speaking of expensive stuff, I saw something else on NHK... an owl fan by Gucci. Have you seen that?",
+      "ja": "ええ、何世紀も前から。あと、高いものと言えば、NHKで別のを見たんですけど……グッチのフクロウの扇子ですよ。あれ見ました？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I did. It's bafflingly expensive.",
+      "ja": "見たわよ。呆れるほど高かったわね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Baffling. That's a good word. What does baffling mean exactly, just so I'm using it right?",
+      "ja": "バッフィング。いい言葉ですね。正確にどういう意味ですか？ちゃんと使えているか確認したくて。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It means confusing, or hard to understand. Like when something makes no sense to you.",
+      "ja": "混乱させる、あるいは理解しにくいってことよ。自分にとって全く意味不明なときね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, got it. Like the price of that fan. It's totally baffling to someone who mostly buys clothes at Uniqlo during a sale.",
+      "ja": "あ、なるほど。あの扇子の値段みたいなものですね。ユニクロのセールで服を買う人間には、完全にバッフィングです。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You don't need to pluralize the word. Just baffling is fine.",
+      "ja": "「ズ」をつけなくていいのよ。「バッフィング」だけで十分よ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right, right. Anyway, a Gucci fan costs as much as my monthly grocery budget. My wife would kill me if I bought one.",
+      "ja": "そうですね。とにかく、グッチの扇子なんて我が家の毎月の食費くらいしますよ。買ったら妻に殺されます。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Probably. Stick to your Uniqlo sales.",
+      "ja": "でしょうね。ユニクロのセールにしておきなさい。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I plan to. Especially with the baby growing up so fast now, we need to save every yen. He's trying to stand up on everything lately.",
+      "ja": "そうします。特に最近うちの子がどんどん大きくなってるから、一円でも節約しないと。最近なんでも掴んで立ち上がろうとするんですよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's a fun age. Hang on to your coffee.",
+      "ja": "楽しい時期ね。コーヒーを取り落とさないように気を付けて。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I'm holding it with both hands today. Well, we better get to work. Stay dry out there, everyone.",
+      "ja": "今日は両手で持ってますよ。さて、そろそろ仕事に行かないとですね。皆さん、風邪をひかないように気をつけてください。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Slight rain",
+      "temp_max": 8.2,
+      "temp_min": 6.4,
+      "rain_probability": 100
+    },
+    "news": [
+      {
+        "title": "Smartphone use while walking may be fueling tensions in Japan",
+        "summary": "Deliberate collisions with pedestrians on streets and in train stations are drawing attention in Japan, with frustration over the persistent habit of using smartphones while walking, despite repeated…",
+        "link": "https://japantoday.com/category/national/smartphone-use-while-walking-may-be-fueling-tensions-in-japan"
+      },
+      {
+        "title": "Beautiful ukiyo-e tarot cards are East-meets-West in more ways than one",
+        "summary": "Although the history of tarot cards stretches back to at least the 15th century, the popular divination tools didn’t become well-known in Japan until after World War II.…",
+        "link": "https://japantoday.com/category/features/beautiful-ukiyo-e-tarot-cards-are-east-meets-west-in-more-ways-than-one"
+      },
+      {
+        "title": "Gucci’s Japanese-style 'owl fan' is kind of cute, and also baffling expensive",
+        "summary": "As someone who buys most of his clothing at always-affordable Uniqlo, and usually when there’s a sale going on, I have to admit that some of the finer…",
+        "link": "https://japantoday.com/category/features/guccis-japanese-style-owl-fan-is-kind-of-cute-and-also-baffling-expensive"
+      }
+    ],
+    "wikipedia": null
+  }
+}
