@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T10:00:49.500014+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. It's December 12th, 2026. Welcome to The Daily Tanu-chan Show.",
+      "ja": "おはようございます。2026年12月12日です。「デイリー・たぬちゃん・ショー」へようこそ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. Give me a second, I'm still working on this tea.",
+      "ja": "おはよう。ちょっと待って、まだこのお茶を飲んでるからさ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I already finished my first coffee and I'm still half asleep. It's so dark in the morning now.",
+      "ja": "僕はもう一杯目のコーヒーを飲み終えたのに、まだ半分寝てるよ。朝はすっかり暗くなったよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Well, it's December. Look outside. Overcast, 14 degrees for the high.",
+      "ja": "そりゃ12月だもん。外を見てごらん。曇りで、最高気温は14度だって。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "14? Feels colder. And rain probability is 29 percent. What does that even mean? Will it rain or not?",
+      "ja": "14度？もっと寒く感じるけどな。それに降水確率は29％か。それっていったいどういうことなんだろう？雨は降るの、降らないの？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It means bring a folding umbrella just in case and don't complain if you get wet.",
+      "ja": "念のために折りたたみ傘を持って行って、濡れても文句を言うなってことよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. I always forget mine anyway. Speaking of things I forget, I was reading the news this morning and saw something about a lawsuit. A student suing a city government because a teacher called them a... wait, what was the word? It wasn't nice.",
+      "ja": "そうだね。どうせいつも忘れちゃうんだよな。忘れ物といえば、今朝ニュースを見てたら訴訟についての記事があったんだよね。先生が生徒のことを「何々」って呼んだからって、生徒が自治体を訴えてるやつ。待って、なんて単語だっけ？ひどい言葉だったけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Cockroach? I saw that headline. The student is asking for 5 million yen in damages.",
+      "ja": "「ゴキブリ」？その見出し見たわ。生徒が500万円の損害賠償を求めてるやつね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, that's it. Five million yen. That's a lot of money, but honestly, calling a kid that... I don't even know what to say. That's not going to change at my office, thankfully, but it's just sad.",
+      "ja": "そう、それそれ。500万円。大金だけど、正直言って子どもにそんなこと言うなんて……なんて言っていいか分からないよ。うちの会社では幸いそんなこと起きないだろうけど、ただただ悲しいよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Teachers are under a lot of pressure, but some lines you just don't cross. Once you say it, you can't take it back.",
+      "ja": "先生たちもプレッシャーが大きいんだろうけど、超えちゃいけない一線ってあるからね。一度口に出したら、もう取り返しがつかないわ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "True. My kid is only a year and a half, but already I worry about what kind of adults they'll meet at school. Time moves so fast.",
+      "ja": "本当だよね。うちの子まだ1歳半なんだけど、学校でどんな大人に出会うのか今から心配になっちゃうよ。時間が経つのはあっという間だな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Enjoy the toddler phase while it lasts. Teenagers just grunt at you.",
+      "ja": "幼児のうちを楽しんでおきなさいよ。ティーンエイジャーになると、うなり声を上げるだけになるんだから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I can't picture that yet. Anyway, there was another news story about art and interior design. Something about digital reproduction of national treasures by Hiroko Machida?",
+      "ja": "まだ想像できないな。それはそうと、アートとインテリアデザインについてのニュースもあったよ。町田ひろ子さんによる国宝のデジタル複製とか何とか。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "The interior design academy. They're making a range of interior art featuring traditional Japanese artworks. High quality digital stuff.",
+      "ja": "あのインテリアのデザインスクールね。日本の伝統的な美術品を使ったインテリアアートのシリーズを展開するみたいよ。質の高いデジタル技術でね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, I didn't know that. It sounds fancy. Like having a museum in your living room.",
+      "ja": "へえ、知らなかったな。なんか高級そうだな。リビングルームに美術館があるみたいになりそう。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Might be nice, depending on the room. My living room is mostly laundry racks right now, so a national treasure might look a bit out of place.",
+      "ja": "部屋によるけど、いいかもしれないね。うちのリビングなんて今はほとんど洗濯物干し場だから、国宝とか置いたらちょっと浮いちゃうかも。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Laundry racks are part of modern interior design. And speaking of design, what about those tarot cards? The ukiyo-e ones.",
+      "ja": "洗濯物干し場も現代のインテリアデザインの一部だよ。デザインといえばさ、あのタロットカードの話は？浮世絵のやつ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "East-meets-West. Tarot started in Europe in the 15th century, but they didn't become popular in Japan until after World War II.",
+      "ja": "「東洋と西洋の融合」ね。タロットは15世紀のヨーロッパで始まったけど、日本で広く知られるようになったのは第二次世界大戦後らしいわよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I saw a picture of one. The card design was really detailed, but the article used a word I had to check. It said the history of tarot cards *stretches* back to the 15th century. Is stretching like... pulling something?",
+      "ja": "写真を見たよ。カードのデザインがすごく細かかったけど、記事の中で確認しなきゃいけない単語があったんだよね。「タロットカードの歴史は15世紀までストレッチする（さかのぼる）」って書いてあったんだけど。ストレッチって、何かを引っ張るってこと？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "In that case, it just means goes back. Like, the history reaches far into the past.",
+      "ja": "その場合は、さかのぼるって意味よ。つまり、歴史がずいぶん昔まで届いているってこと。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, okay. Makes sense. Not doing morning yoga with the cards, then.",
+      "ja": "ああ、なるほどね。じゃあカードと一緒に朝ヨガをするわけじゃないんだね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Definitely not. Though reading your future on a yoga mat sounds exhausting.",
+      "ja": "絶対に違うわね。まあ、ヨガマットの上で自分の将来を占うなんて疲れそうだけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "My future right now is just surviving until the weekend. We're almost there.",
+      "ja": "今の僕の将来は、週末まで生き延びることだけだな。もうすぐだけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Almost. Finish your coffee. We have work to do.",
+      "ja": "もう少しね。コーヒーを飲み終えなさい。仕事があるでしょ。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Overcast",
+      "temp_max": 14.2,
+      "temp_min": 7.8,
+      "rain_probability": 29
+    },
+    "news": [
+      {
+        "title": "Student called 'cockroach' by teacher seeks ¥5 mil in damages",
+        "summary": "A student is seeking 5 million yen in damages from a local city government, alleging that a public elementary school teacher repeatedly called the pupil &quot;cockroach,&quot; causing mental…",
+        "link": "https://japantoday.com/category/national/student-called-cockroach-by-teacher-seeks-5-mil.-yen-in-damages"
+      },
+      {
+        "title": "Hiroko Machida brings Japan’s national treasures in focus with high-quality digital reproduction",
+        "summary": "The Machida Hiroko Interior Coordinator Academy, a leading interior design college and architecture practise, is launching a range of interior art featuring Japan’s most treasured artworks. The academy…",
+        "link": "https://japantoday.com/category/features/hiroko-machida-brings-japans-national-treasures-in-focus-with-high-quality-digital-reproduction"
+      },
+      {
+        "title": "Beautiful ukiyo-e tarot cards are East-meets-West in more ways than one",
+        "summary": "Although the history of tarot cards stretches back to at least the 15th century, the popular divination tools didn’t become well-known in Japan until after World War II.…",
+        "link": "https://japantoday.com/category/features/beautiful-ukiyo-e-tarot-cards-are-east-meets-west-in-more-ways-than-one"
+      }
+    ],
+    "wikipedia": null
+  }
+}
