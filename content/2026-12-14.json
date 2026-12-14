@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:28:35.292095+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex.",
+      "ja": "おはよう、アレックス。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. God, I need this coffee. My kid was up at three this morning for no reason at all.",
+      "ja": "おはようございます、サラ。あー、このコーヒーがないと無理だ。うちの子、今朝3時に理由もなく起きちゃってさ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Eighteen months old now, right? It's a loud phase.",
+      "ja": "もう1歳半だっけ。騒がしい時期よね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, exactly. And looking outside today, it matches my mood. Total gray soup.",
+      "ja": "そう、まさにね。で、外の天気を見ると今の自分の気分にぴったりだよ。どんよりしたスープみたいだ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Rain all day. High of eight degrees, low of five point six. Bring a real umbrella.",
+      "ja": "一日中雨だって。最高気温8度で最低が5.6度。ちゃんとした傘を持って出ないとね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I tried biking this morning because I thought the forecast was wrong. Big mistake. My shoes are soaked.",
+      "ja": "今朝、天気予報が外れると思って自転車で行こうとしたんだよね。大失敗だった。靴がびしょ濡れだよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You do that every time it looks even slightly cloudy.",
+      "ja": "ちょっと曇っただけでも毎回それやるよね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Hope springs eternal, right? Anyway, welcome to The Daily Tanu-chan Show. Let's just get through the news before my brain wakes up.",
+      "ja": "希望は尽きないって言うからさ。まあいいや、ザ・デイリー・タヌちゃん・ショーへようこそ。脳が完全に目覚める前にニュースでも片付けようか。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Did you see that bit about the kanji of the year for 2026?",
+      "ja": "2026年の今年の漢字のニュース、見た？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, 'arashi'—storm. Because of the idol group and the weather.",
+      "ja": "うん、「嵐」ね。あのアイドルグループの名前と天候から選ばれたってやつ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Feels a bit obvious, doesn't it? They pick it every time something big happens.",
+      "ja": "なんだかちょっと安易じゃない？何か大きなことがあるたびに選ばれてる気がするけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That's not going to change at my office either. Every year it's the same stress, different day.",
+      "ja": "うちの会社も同じだな。毎年ストレスの内容は変わるけど、やってることは一緒だよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "There was also that strange news from Niigata. A body found on the coast.",
+      "ja": "それから新潟の変なニュースもあったわね。海岸で遺体が見つかったっていう。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, yeah. A woman missing from Toyama since November. That's just sad. I read that headline and didn't really know how to process it.",
+      "ja": "あぁ、うん。11月から富山で行方不明になってた女性のね。本当に悲しいよ。あの見出しを読んでも、どう受け止めていいか分からなかったな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's a grim story for a Monday morning. But there was something lighter on NHK too. The hip-hop dancing grandmothers.",
+      "ja": "月曜の朝から暗い話よね。でもNHKにはもう少し明るいニュースもあったわよ。ヒップホップを踊るおばあちゃんたちのやつ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "The 'Rice Dance' video? I watched it twice. Those ladies have better rhythm than I do.",
+      "ja": "「ライスダンス」の動画？僕、2回も見ちゃったよ。あの人たち、僕よりずっとリズム感いいもん。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "They looked like they were having fun. Much better than complaining about the rain.",
+      "ja": "楽しそうだったわよ。雨の日の文句を言うよりよっぽどいいわね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "True. Hey, speaking of weird words in the news, I saw this article about some political thing and the writer called a decision a \"whitewash.\" What does that actually mean in English?",
+      "ja": "確かに。あ、そういえばニュースの変な言葉といえばさ、政治の記事で記者が決定のことを「whitewash」って呼んでたんだけど、英語でそれってどういう意味なの？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It means covering up mistakes or making something bad look clean and normal. Like painting over a dirty wall instead of fixing it.",
+      "ja": "ミスを隠蔽したり、悪いことを何ともないように見せかけたりすることよ。直す代わりに汚い壁の上からペンキを塗るような感じね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, okay. So basically hiding the mess. We definitely have that at corporate.",
+      "ja": "あぁ、なるほどね。要するにゴマカシってことか。うちの会社にも確実にあるな、それ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Every large organization does.",
+      "ja": "大きな組織にはどこでもあるわよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Well, on that cheerful note, I need a refill on this coffee before my next meeting.",
+      "ja": "さて、そんな明るい話題の中で、次の会議の前にコーヒーのおかわりが必要だな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Try not to get your shoes wet again on the way to the pantry.",
+      "ja": "給湯室に行く途中でまた靴を濡らさないようにね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "No promises. See you tomorrow, everyone.",
+      "ja": "約束はできないな。皆さん、また明日。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Bye.",
+      "ja": "じゃあね。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Moderate rain",
+      "temp_max": 8.3,
+      "temp_min": 5.6,
+      "rain_probability": 100
+    },
+    "news": [
+      {
+        "title": "Body of missing woman, wearing only bra, boot and one sock, found on Niigata shore",
+        "summary": "A 50-year-old woman who had been missing from Toyama City since Nov 22 has been found dead on the coast of Niigata Prefecture.\nAccording to the police, Satsuki…",
+        "link": "https://japantoday.com/category/national/body-of-missing-woman-wearing-only-bra-boot-and-one-sock-found-on-niigata-beach"
+      },
+      {
+        "title": "Japan’s hip-hop dancing granny shows off her moves in new 'Rice Dance' video",
+        "summary": "Last year, we were blown away by a trio of grandmothers who showed off some impressive hip-hop moves as they danced to the title track from Bruno Mars’…",
+        "link": "https://japantoday.com/category/features/japans-hip-hop-dancing-granny-shows-off-her-moves-in-new-rice-dance-video"
+      },
+      {
+        "title": "Kanji for storm (嵐) picked to mark 2026, referring to Arashi disbanding, bad weather",
+        "summary": "The kanji for arashi (嵐),  the name of a hugely popular male idol group that also means storm, was picked as the Chinese character best corresponding to the…",
+        "link": "https://japantoday.com/category/national/kanji-for-storm-picked-to-mark-2026-amid-arashi-disbanding-bad-weather"
+      }
+    ],
+    "wikipedia": null
+  }
+}
