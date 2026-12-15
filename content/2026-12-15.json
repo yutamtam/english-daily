@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T14:32:39.972130+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. Welcome to The Daily Tanu-chan Show. December 15th, already.",
+      "ja": "おはようございます、サラ。「ザ・デイリー・たぬちゃん・ショウ」へようこそ。もう12月15日ですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. It really is. December's flying by.",
+      "ja": "おはよう。本当だね。12月はあっという間に過ぎていくよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "My coffee machine made a weird noise this morning. Like a cat coughing.",
+      "ja": "今朝、コーヒーメーカー変な音立てたんだよね。猫が咳してるみたいな音。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You should probably clean it.",
+      "ja": "掃除した方がいいんじゃない。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Probably. Anyway, it's raining outside. Total gloom.",
+      "ja": "そうかも。とにかく、外は雨だよ。すっきりしない天気だな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Moderate drizzle. High of nine, low of four. Don't forget your umbrella.",
+      "ja": "小雨だね。最高9度で最低4度。傘忘れないでよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ninety-eight percent rain probability. That's not a prediction, that's a guarantee.",
+      "ja": "降水確率98％か。それ予測じゃなくて確定じゃん。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Just take the umbrella, Alex.",
+      "ja": "いいから傘持って行って、アレックス。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. Did you see that news about the design guy? Keisuke Unosawa.",
+      "ja": "はい。あのデザイナーのニュース見た？宇野沢啓輔さんのやつ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "The one making the ordinary extraordinary?",
+      "ja": "凡庸なものを非凡にするっていうやつ？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. No fancy design school, no expensive internships abroad. Just started making things. I read that and thought, I could do that. Then I looked at my desk and realized I can't.",
+      "ja": "そう。すごいデザイン学校を出たわけでも、海外の高いインターンに行ったわけでもなくて。ただ作り始めたって。それを読んで、自分にもできるかなって思ったんだけど、自分の机を見たら無理だって気づいた。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "At least you have your coffee.",
+      "ja": "少なくともコーヒーはあるんでしょ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That's true. It's my only talent right now. Speaking of news, what's this about a city near Osaka appealing a same-sex marriage ruling?",
+      "ja": "本当だね。今のところそれが唯一の特技かな。話変わるけど、大阪近くの市が同性婚の判決に対して控訴したってニュース、あれ何なの？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "A couple got married abroad, and a court gave them legal recognition. But the local government is appealing it.",
+      "ja": "海外で結婚したカップルがいて、裁判所が法的な承認を与えたんだけど、自治体がそれを不服として控訴したんだよね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "It feels like these cases keep popping up everywhere lately. That's not going to change at my office, though. My boss still prints out emails.",
+      "ja": "最近こういう裁判ってあちこちで出てる気がするな。まあ、うちの会社じゃそんなの変わらないけどね。上司はいまだにメールを印刷してるし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Printing emails is a classic move.",
+      "ja": "メールの印刷は定番だね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "And there was another weird one about social media and kids. The government won't ban kids from platforms, but they might use My Number cards to vouch for age?",
+      "ja": "あと、子どもとSNSに関する変なニュースもあったよ。政府は子供のプラットフォーム利用を禁止しない代わりに、年齢確認にマイナンバーカードを使うかもしれないって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Vouch. That means to confirm or guarantee something.",
+      "ja": "Vouchね。何かを証明したり保証したりするって意味だよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, okay. Vouch for you. Like, my wife vouches for me when I try to buy weird gadgets online.",
+      "ja": "あぁ、なるほど。「vouch for you」ね。僕がネットで変なガジェットを買おうとするときに、妻が保証人になってくれるみたいな感じ？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "More like verifying your identity. But sure, your gadget habit works as an example.",
+      "ja": "身元を確認するって感じに近いけどね。まあ、あなたのガジェットの趣味でも例えとしては成立するかな。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Kids and doomscrolling... I'm glad my little one is still too young for all that. Though sometimes I catch the baby staring at my phone screen like it's a window to another dimension.",
+      "ja": "子供とドゥームスクローリングね…うちの子はまだ小さくてそういうのとは無縁でよかったよ。もっとも、赤ちゃんが僕のスマホの画面を別の次元への窓みたいにじっと見つめてる時があるけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Just wait until they're teenagers. My kids ignore me unless they need Wi-Fi passwords or snacks.",
+      "ja": "ティーンエイジャーになるまで待ってなよ。うちの子なんて、Wi-Fiのパスワードかおやつが必要なとき以外は無視だもん。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That sounds peaceful in a weird way.",
+      "ja": "変な話だけど、それも平和そうだね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's quiet. Too quiet sometimes. Anyway, we should probably wrap this up and get to work.",
+      "ja": "静かだよ。時々静かすぎるくらいね。さて、そろそろ終わって仕事に行かないとね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. One more cup of coffee first. Watch me spill it in the rain.",
+      "ja": "そうだね。まずはもう一杯コーヒー飲んでから。雨の中こぼさないようにしなきゃ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Don't do that. See you tomorrow, everyone.",
+      "ja": "やめてよね。それでは皆さん、また明日。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Bye.",
+      "ja": "バイバイ。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Moderate drizzle",
+      "temp_max": 9.1,
+      "temp_min": 4.8,
+      "rain_probability": 98
+    },
+    "news": [
+      {
+        "title": "Making the ordinary extraordinary with Keisuke Unosawa",
+        "summary": "The story of Keisuke Unosawa’s design career is far from ordinary. You won’t find skills developed at a prestigious design school or an expensive intern program abroad; there…",
+        "link": "https://japantoday.com/category/features/making-the-ordinary-extraordinary-with-keisuke-unosawa"
+      },
+      {
+        "title": "City in Japan appeals landmark ruling recognizing overseas same-sex marriage",
+        "summary": "A city near Osaka in western Japan filed an ‌appeal on Tuesday against a landmark court ruling giving legal recognition to two women married abroad.\nJapanese national Rei…",
+        "link": "https://japantoday.com/category/national/japan-city-appeals-landmark-ruling-recognising-overseas-same-sex-marriage"
+      },
+      {
+        "title": "Japan won’t ban kids from social media, but your My Number card might soon have to vouch for you",
+        "summary": "Governments worldwide are racing to protect kids from misinformation, and keep them from turning into doomscrolling zombies, as social media feeds fill up with questionable claims, brainrot and…",
+        "link": "https://japantoday.com/category/national/japan-won%E2%80%99t-ban-kids-from-social-media-but-your-my-number-card-might-soon-have-to-vouch-for-you"
+      }
+    ],
+    "wikipedia": null
+  }
+}
