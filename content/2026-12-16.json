@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T08:53:00.318614+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. It's December 16th, 2026. This is The Daily Tanu-chan Show. And I really need this coffee.",
+      "ja": "おはようございます。2026年12月16日です。「ザ・デイリー・タヌちゃん・ショー」のお時間です。このコーヒーが本当に必要なんですよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. It's Tuesday. You say that every day.",
+      "ja": "おはよう。火曜日ね。それ毎日言ってるわよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Because it's true every day. Look outside. It's completely overcast. Feels freezing.",
+      "ja": "毎日本当のことだからさ。外見てよ。どんより曇ってるし、凍えそうだよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "The forecast says a high of 8.5 degrees and a low of 4.5. No rain though. Only four percent.",
+      "ja": "予報では最高が8.5度で最低が4.5度だって。でも雨は降らないみたい。確率たったの4パーセントだし。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Four percent means zero when you're walking to the station without an umbrella and the wind hits you.",
+      "ja": "4パーセントなんて、傘も持たずに駅まで歩いてて風がビューッと吹いたらゼロと同じだよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You worry too much about the weather. Did you see the news about Japan Airlines?",
+      "ja": "天気のこと気にしすぎよ。日本航空のニュース見た？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, about the seats? Yeah, they're lowering the age limit. Two-year-olds will need their own tickets on domestic flights now, right?",
+      "ja": "ああ、座席のやつ？うん、年齢制限を引き下げるんだよね。国内線で2歳の子も自分のチケットが必要になるんでしょ？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's right. From under three to under two.",
+      "ja": "その通りよ。3歳未満から2歳未満になるの。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Man. Traveling with kids is already so expensive. I can't imagine paying a full seat fare for a toddler who's just going to kick the back of my seat anyway.",
+      "ja": "もう、子供連れの旅行ってただでさえお金かかるのに。どうせ僕の座席の背中を蹴り続けるだけの幼児のために、席代をまるまる払うなんて想像できないな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Well, they take up a whole seat. It makes sense for the airlines.",
+      "ja": "まあ、席を1つ占領するわけだし、航空会社としては当然なんじゃない。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I know, I know. But still. My little one isn't quite there yet, but I'm already dreading it.",
+      "ja": "わかってる、わかってるけどさ。うちの子はまだそこまで大きくないけど、今から気が重いよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You'll survive. By the time they're teenagers, you'll miss when they just kicked your seat.",
+      "ja": "なんとかなるわよ。子供が十代になったら、ただ背中を蹴られてた頃が懐かしくなるんだから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That sounds terrifying.",
+      "ja": "それ、なんかすごく怖い響きですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's just life. Speaking of design and everyday things, did you read that article about Keisuke Unosawa?",
+      "ja": "それが人生よ。デザインとか日常のことに話は戻るけど、鵜澤圭輔さんの記事読んだ？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "The guy who makes ordinary things extraordinary? Yeah. He didn't even go to a fancy design school or anything.",
+      "ja": "普通のものを非凡なものにする人だっけ？うん。すごいデザインの学校とか行ったわけじゃないんだよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Right. He just started working and built his career step by step. I liked that. Not everything has to follow a strict orthodoxy.",
+      "ja": "そう。働き始めてから一歩ずつキャリアを築いていったのよ。そこがいいなと思って。何もかもが厳格な orthodoxy に従う必要はないってことね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Wait, orthodoxy? What does that mean exactly?",
+      "ja": "ちょっと待って、 orthodoxy ってどういう意味だっけ？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Traditional rules or accepted ways of doing things. Like the standard path you're 'supposed' to take.",
+      "ja": "伝統的なルールとか、一般的に正しいとされているやり方のことよ。歩むべきとされている王道の道みたいな感じね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, got it. Traditional ways. Yeah, my office is full of that. If you don't do things the standard way, people look at you funny.",
+      "ja": "あぁ、なるほどね。昔からのやり方か。うん、僕の会社なんてそういうのばっかりだよ。普通やり方を変えると、みんな変な目で見てくるし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's just how large companies work. They don't like surprises.",
+      "ja": "大企業なんてそんなものよ。サプライズは嫌いなんだから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Too true. Anyway, we should probably wrap this up and get to our actual work before my coffee wears off.",
+      "ja": "本当にそうですよね。さて、コーヒーの効果が切れる前に、この辺でそろそろ本業に戻らないとね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Go ahead. I've got my tea.",
+      "ja": "どうぞ行ってらっしゃい。私はお茶があるから。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Overcast",
+      "temp_max": 8.5,
+      "temp_min": 4.5,
+      "rain_probability": 4
+    },
+    "news": [
+      {
+        "title": "JAL to require seat purchases for 2-year-olds on domestic flights",
+        "summary": "Japan Airlines Co said Tuesday it will lower the age limit for infants who can fly without purchasing seats on domestic flights from under 3 to under 2…",
+        "link": "https://japantoday.com/category/national/update1-jal-to-require-seat-purchases-for-2-year-olds-on-domestic-flights"
+      },
+      {
+        "title": "Body of missing woman, wearing only bra, boot and one sock, found on Niigata shore",
+        "summary": "A 50-year-old woman who had been missing from Toyama City since Nov 22 has been found dead on the coast of Niigata Prefecture.\nAccording to the police, Satsuki…",
+        "link": "https://japantoday.com/category/national/body-of-missing-woman-wearing-only-bra-boot-and-one-sock-found-on-niigata-beach"
+      },
+      {
+        "title": "Making the ordinary extraordinary with Keisuke Unosawa",
+        "summary": "The story of Keisuke Unosawa’s design career is far from ordinary. You won’t find skills developed at a prestigious design school or an expensive intern program abroad; there…",
+        "link": "https://japantoday.com/category/features/making-the-ordinary-extraordinary-with-keisuke-unosawa"
+      }
+    ],
+    "wikipedia": null
+  }
+}
