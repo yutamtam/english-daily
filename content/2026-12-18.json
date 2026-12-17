@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-17T22:39:06.407143+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex. December 17th already.",
+      "ja": "おはよう、アレックス。もう12月17日だね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. Yeah, end of the year. My coffee tastes burnt today. Not a good start.",
+      "ja": "おはようございます、サラ。本当、もう年末ですね。今日のコーヒー、なんか焦げ臭いな。嫌なスタートだ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You used the wrong beans again.",
+      "ja": "また違う豆を使ったんでしょ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Probably. Anyway, welcome to The Daily Tanu-chan Show. It's pretty grey out there this morning.",
+      "ja": "そうかもしれません。まあいいか、デイリー・たぬちゃん・ショーへようこそ。今朝は外がかなりどんよりしてますね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Overcast. High of about fifteen point five, low down near four. No rain though, so that's something.",
+      "ja": "曇りね。最高気温が15.5度くらいで、最低が4度近く。でも雨は降らないみたいだから、そこは救いかな。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, I'll take no rain. My kid woke up at five today for no reason. I'm running on fumes.",
+      "ja": "雨がないなら助かります。うちの子が今朝、理由もなく5時に起きてさ。もうエネルギー切れだよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Five is early. My youngest used to do that. You just stare at the wall.",
+      "ja": "5時は早いね。うちの下の子も昔そうだったよ。ただ壁をぼんやり見つめるだけなんだよね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Exactly. Just staring. Speaking of weird things, I was reading some news earlier. Did you see this thing about digital reproduction of national treasures?",
+      "ja": "本当、ただ見つめるだけ。変な話といえばさ、さっきニュースを読んでてさ。国宝のデジタル複製についての記事を見た？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Oh, Hiroko Machida's interior design academy making art pieces based on old artworks?",
+      "ja": "あぁ、町田ひろ子インテリアコーディネーターアカデミーが、古い美術品をベースにしたアート作品を作るとかいうやつ？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, that. It sounds cool, but honestly, if I put something like that in my living room, the baby would probably try to draw on it.",
+      "ja": "そう、それ。かっこいいと思うけど、正直あんなのをリビングに置いたら、うちの子が絶対ラクガキしようとするだろうな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Give it ten years. Right now, keep the walls clear.",
+      "ja": "あと10年待ちなさい。今は壁をきれいにしておくことね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Good advice. There was another weird one about a steampunk event in Harajuku. What does steampunk even mean? I see that word all the time.",
+      "ja": "いいアドバイスだ。それと、原宿でのスチームパンクのイベントについての変なニュースもあったよ。スチームパンクってどういう意味なんだろう？ あの言葉、よく見かけるんだけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's like Victorian aesthetics mixed with old industrial technology. Lots of brass gears and goggles.",
+      "ja": "ヴィクトリア朝の美意識と、古い産業技術が混ざった感じのものよ。真鍮の歯車とかゴーグルがたくさん出てくるやつ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, like a train engine style. I don't think I could pull off wearing goggles to the office, though.",
+      "ja": "あぁ、機関車みたいなスタイルね。でも、会社にゴーグルをつけて行くのは無理だな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Your boss might have questions.",
+      "ja": "上司に何か聞かれるかもしれないね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Definitely. And then there was an article about anime high school versus real high school. Apparently, college students were talking about it. The word they used was 'slice-of-life'. What does that actually mean in English?",
+      "ja": "間違いないね。それから、アニメの高校と実際の高校を比較した記事もあったよ。大学生がその話をしていたみたい。そこで使われていたのが「slice-of-life」って言葉なんだけど。英語で本当はどういう意味なの？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It just means a realistic story about everyday life, without big battles or magic. Just normal people doing normal things.",
+      "ja": "大きな戦いとか魔法がなくて、日常の生活を描いたリアルなストーリーってことよ。普通の人が普通のことにしてるだけのね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, I see. Like watching people commute and drink burnt coffee. That's my life.",
+      "ja": "なるほどね。通勤して焦げたコーヒーを飲む人たちを見るみたいな。それって僕の人生じゃん。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Except without the nice background music.",
+      "ja": "素敵な背景音楽がないこと以外はね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. Well, that's enough news for today. I need another cup of coffee. Hopefully a better one.",
+      "ja": "そうだね。まぁ、今日のニュースはそれくらいでいいか。もう一杯コーヒーが必要だな。今度は美味しいやつだといいけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Good luck with that.",
+      "ja": "うまくいくといいね。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Overcast",
+      "temp_max": 15.5,
+      "temp_min": 3.9,
+      "rain_probability": 0
+    },
+    "news": [
+      {
+        "title": "Hiroko Machida brings Japan’s national treasures in focus with high-quality digital reproduction",
+        "summary": "The Machida Hiroko Interior Coordinator Academy, a leading interior design college and architecture practise, is launching a range of interior art featuring Japan’s most treasured artworks. The academy…",
+        "link": "https://japantoday.com/category/features/hiroko-machida-brings-japans-national-treasures-in-focus-with-high-quality-digital-reproduction"
+      },
+      {
+        "title": "Two-day event will bring unique Japan-inspired steampunk style to Harajuku",
+        "summary": "While the steampunk style generally incorporates 19th century industrial technology and Victorian aesthetics, Japan’s largest steampunk event, Steam Garden, showcases the fashion with its own unique twist. Drawing…",
+        "link": "https://japantoday.com/category/features/two-day-event-will-bring-unique-japan-inspired-steampunk-style-to-harajuku"
+      },
+      {
+        "title": "Japanese college students share four ways anime high school is different from real high school",
+        "summary": "Compared to other forms of media, Japanese animation has always had a penchant for teenage protagonists, and the rising popularity of slice-of-life-genre anime means that every TV season…",
+        "link": "https://japantoday.com/category/features/japanese-college-students-share-four-ways-anime-high-school-is-different-from-real-high-school"
+      }
+    ],
+    "wikipedia": null
+  }
+}
