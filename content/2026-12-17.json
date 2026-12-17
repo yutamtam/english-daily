@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T00:43:22.469601+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. It's December 17th, 2026. Welcome to The Daily Tanu-chan Show.",
+      "ja": "おはようございます。2026年12月17日です。「ザ・デイリー・タヌちゃん・ショー」へようこそ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex. You've got that coffee look again.",
+      "ja": "おはよう、アレックス。またコーヒーが手放せない顔をしてるね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I need it. My coffee is non-negotiable this morning because I biked through the rain.",
+      "ja": "必要なんだよね。今朝は雨の中を自転車で来たから、コーヒーなしなんて考えられないよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Oh, right. It's raining out there. High of six point five, low of four point eight. One hundred percent chance of rain all day.",
+      "ja": "ああ、そうだね。外は雨か。最高気温が6.5度で最低が4.8度。一日中、降水確率100％だって。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, exactly. I’m soaked. My socks are completely done for.",
+      "ja": "そうそう。びしょ濡れだよ。靴下なんて完全に終わってる。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You should keep an extra pair at your desk. You've been saying that since autumn.",
+      "ja": "机の引き出しに予備の靴下を置いておきなよ。それ、秋からずっと言ってるよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I keep forgetting. Anyway, I saw some weird news this morning on my phone while drying my shoes.",
+      "ja": "忘れちゃうんだよね。それはそうと、靴を乾かしてる時に今朝のニュースで変なのを見たよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Which one? The monkey or the pop group?",
+      "ja": "どれ？お猿さんの話？それともアイドルグループ？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "The monkey. Punch the orphaned monkey at the zoo. It's so sad. Dozens of people were crying there.",
+      "ja": "お猿さんの方。動物園の、親を亡くしたパンチっていうおサルさんが急死しちゃって。すごく悲しいよね。たくさんの人が泣いて祈ってたらしいよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I read that. People really cared about him. He was always carrying around that stuffed toy.",
+      "ja": "読んだよ。みんなすごく可愛がってたんだね。いつもぬいぐるみを抱っこしてた子でしょう。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. It's tough. Reminds me of when my kid gets attached to things. Wait, what about the pop group news?",
+      "ja": "うん。切ないよね。うちの子がお気に入りのものに執着するのを思い出しちゃった。待って、アイドルグループのニュースって何？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "They picked the kanji for storm to mark twenty twenty-six, because of Arashi disbanding and the bad weather.",
+      "ja": "嵐の解散と悪天候にちなんで、2026年を象徴する漢字に「嵐」が選ばれたんだって。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, arashi. That makes sense. But I feel like I read about kanji of the year every year and I always forget them by January.",
+      "ja": "あー、嵐ね。なるほど。でも、今年の漢字のニュースって毎年読む気がするけど、1月にはもう忘れちゃうんだよね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's pretty normal, Alex.",
+      "ja": "まあ、普通そんなもんじゃない、アレックス。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "And there was something else about a Sailor Moon fan club taking applications for twenty seventeen with English support? That sounds kind of arduous.",
+      "ja": "あと、セーラームーンのファンクラブが英語サポート付きで2017年の会員を募集するって話もあったよ。なんだか「アーデュアス」な感じがするね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Arduous? You mean difficult and tiring?",
+      "ja": "アーデュアス？ 大変で疲れるってこと？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. Joining an international fan club for an old anime. Sounds like a lot of work.",
+      "ja": "そう。古いアニメの海外向けファンクラブに入るなんて、すごく大変そうだなと思って。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "People who love Sailor Moon are very dedicated. It's been twenty-six years since the manga started, apparently.",
+      "ja": "セーラームーンが好きな人たちは熱量がすごいからね。マンガが始まってからもう26年経つらしいよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Twenty-six years... Wow. I was in elementary school.",
+      "ja": "26年か……すごいな。僕、小学生だったよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Please don't do math out loud. It makes me feel old.",
+      "ja": "頼むから声に出して計算しないで。年を感じちゃうでしょ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, sorry. Anyway, I should probably go check my emails before the morning meeting.",
+      "ja": "あ、ごめん。とにかく、朝のミーティングの前にメールチェックしなきゃ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Go ahead. And dry those socks.",
+      "ja": "行ってらっしゃい。それと、その靴下をちゃんと乾かしなさい。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Slight rain",
+      "temp_max": 6.5,
+      "temp_min": 4.8,
+      "rain_probability": 100
+    },
+    "news": [
+      {
+        "title": "Sailor Moon fan club taking applications for 2017, with English sign-up support",
+        "summary": "The Sailor Moon manga debuted 26 years ago, and during the decades since, the franchise has built one of the most passionate fanbases around. So it’s surprising to…",
+        "link": "https://japantoday.com/category/features/sailor-moon-fan-club-taking-applications-for-2017-with-english-sign-up-support"
+      },
+      {
+        "title": "Tearful fans pray at zoo after Punch the orphaned monkey dies suddenly",
+        "summary": "Dozens of people, many of them wiping away tears, prayed at a Japanese zoo Saturday after the sudden death of their beloved Punch, the orphaned monkey carrying a…",
+        "link": "https://japantoday.com/category/national/tearful-fans-pray-at-a-japanese-zoo-after-punch-the-orphaned-monkey-dies-suddenly"
+      },
+      {
+        "title": "Kanji for storm (嵐) picked to mark 2026, referring to Arashi disbanding, bad weather",
+        "summary": "The kanji for arashi (嵐),  the name of a hugely popular male idol group that also means storm, was picked as the Chinese character best corresponding to the…",
+        "link": "https://japantoday.com/category/national/kanji-for-storm-picked-to-mark-2026-amid-arashi-disbanding-bad-weather"
+      }
+    ],
+    "wikipedia": null
+  }
+}
