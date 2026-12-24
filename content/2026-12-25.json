@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T23:20:18.562676+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. It's December 24th, 2026. You're listening to The Daily Tanu-chan Show.",
+      "ja": "おはようございます。2026年12月24日です。「デイリー・たぬちゃん・ショー」のお時間です。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex. Need that coffee?",
+      "ja": "おはよう、アレックス。コーヒー要る？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I can't start without it. My kid was up three times last night. I'm running on fumes.",
+      "ja": "それなしじゃ始まらないよ。昨日の夜、うちの子が3回も起きてさ。もうエネルギー切れだよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Teething?",
+      "ja": "歯が生えてる時期？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Probably. Or just general chaos. Anyway, look at the rain outside. It's pouring.",
+      "ja": "多分ね。あるいは、ただの混乱か。とにかく、外の雨を見てよ。どしゃ降りだ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's seven degrees right now, and it's not going up. A hundred percent chance of rain all day.",
+      "ja": "今7度で、気温は上がらないみたい。一日中降水確率100％だって。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Great. Christmas Eve in the freezing rain. My shoes are going to be soaked by the time I get to the station.",
+      "ja": "最高だね。凍える雨のクリスマスイブか。駅に着く頃には靴がびしょ濡れになるよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Wear your boots. You have boots, right?",
+      "ja": "ブーツ履きなよ。持ってるでしょ？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Somewhere in the genkan, buried under three pairs of sneakers. I'll just deal with wet socks.",
+      "ja": "玄関のどこかにあるはず。スニーカー3足の下敷きになってる。濡れた靴下のままでいいや。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You'll regret that by noon.",
+      "ja": "お昼頃に後悔するよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Probably. Did you see the news today? I was reading about Gucci on my phone this morning.",
+      "ja": "そうかもね。今日のニュース見た？ 今朝、スマホでグッチの記事を読んでたんだ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "The owl fan?",
+      "ja": "フクロウの扇子のやつ？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. It's Japanese-style, which is kind of neat, but it's bafflingly expensive. I buy everything at Uniqlo on sale.",
+      "ja": "そう。日本風でちょっと面白いけど、意味が分からないくらい高いよね。僕は何でもユニクロのセールで買うのにさ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Well, you aren't their target customer, Alex.",
+      "ja": "まあ、アレックスはあそこのターゲット層じゃないからね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Fair enough. What does bafflingly mean, by the way? I saw it in the headline.",
+      "ja": "確かにね。ところで bafflingly ってどういう意味？ 見出しにあったんだけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It means in a way that's hard to understand. Like, confusingly expensive.",
+      "ja": "理解するのが難しいってことよ。つまり、わけが分からないくらい高いってこと。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, okay. That fits the price tag. Like, who pays that much for a fan?",
+      "ja": "あー、なるほど。あの値段にはぴったりだね。あんな扇子に誰があんなにお金を払うんだろ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "People with too much money. Speaking of news, JR West is planning a fare hike in 2028.",
+      "ja": "お金持ちの人たちよ。ニュースといえば、JR西日本が2028年に運賃の値上げを予定してるって。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "An average of ten percent across the board. I saw that. That's not going to change at my office. We still have to commute.",
+      "ja": "全体で平均10％だってね。見たよ。あれが出ても僕の会社の通勤事情は変わらないな。通勤しなきゃいけないし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Of course you do. Prices go up, people keep riding the trains.",
+      "ja": "当然でしょ。値段が上がっても、みんな電車に乗り続けるんだから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "It just feels like everything is getting more expensive. Even rice. Did you see that hip-hop dancing granny video?",
+      "ja": "何もかも高くなってる気がするよ。お米ですらさ。そういえば、ヒップホップを踊るおばあちゃんの動画って見た？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "The Rice Dance one? Yes. She had great energy.",
+      "ja": "お米ダンスのやつ？ うん、見たよ。すごい元気だったね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I hope I can move like that when I'm seventy. Right now, I can barely touch my toes after carrying the baby all morning.",
+      "ja": "70歳あんな風に動けたらいいな。今の僕なんて、朝から子どもを抱っこしただけで前屈もできないよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You just need to stretch more. You're thirty-something, Alex, not eighty.",
+      "ja": "もっとストレッチしなさいよ。まだ30代でしょ、80歳じゃないんだから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I feel eighty when I wake up at five AM. Anyway, we better get to work. Stay dry out there today, everyone.",
+      "ja": "朝5時に起きた時は80歳みたいな気分だよ。とにかく、そろそろ仕事に行かないとね。皆さん、今日は濡れないように気をつけてください。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "And wear your boots.",
+      "ja": "あと、ブーツを履くことね。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Moderate rain",
+      "temp_max": 7.0,
+      "temp_min": 4.1,
+      "rain_probability": 100
+    },
+    "news": [
+      {
+        "title": "Gucci’s Japanese-style 'owl fan' is kind of cute, and also baffling expensive",
+        "summary": "As someone who buys most of his clothing at always-affordable Uniqlo, and usually when there’s a sale going on, I have to admit that some of the finer…",
+        "link": "https://japantoday.com/category/features/guccis-japanese-style-owl-fan-is-kind-of-cute-and-also-baffling-expensive"
+      },
+      {
+        "title": "Japan’s hip-hop dancing granny shows off her moves in new 'Rice Dance' video",
+        "summary": "Last year, we were blown away by a trio of grandmothers who showed off some impressive hip-hop moves as they danced to the title track from Bruno Mars’…",
+        "link": "https://japantoday.com/category/features/japans-hip-hop-dancing-granny-shows-off-her-moves-in-new-rice-dance-video"
+      },
+      {
+        "title": "JR West plans first across-the-board fare hike in 2028",
+        "summary": "West Japan Railway Co (JR West) announced Wednesday that it had applied for government approval to raise fares by an average of 10.4% across its railway network from…",
+        "link": "https://japantoday.com/category/national/jr-west-plans-first-across-the-board-fare-hike-in-2028"
+      }
+    ],
+    "wikipedia": null
+  }
+}
