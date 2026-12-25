@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-25T23:16:43.714927+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. Welcome to The Daily Tanu-chan Show. It's December 25th, Wednesday.",
+      "ja": "おはようございます、サラ。『ザ・デイリー・タヌチャン・ショウ』へようこそ。12月25日、水曜日ですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. Grab your coffee?",
+      "ja": "おはよう。コーヒーは持った？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, barely. Need it today. It's freezing out there.",
+      "ja": "うん、ギリギリでね。今日はないとやってられないよ。外はめちゃくちゃ寒いし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Well, the forecast says overcast all day. High of seven, low of one. And high chance of rain later.",
+      "ja": "天気予報だと、一日中曇りみたいよ。最高7度で最低1度。あと、後で雨が降る確率も高いって。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Rain? On Christmas? Great. Perfect weather for walking to the station.",
+      "ja": "雨？クリスマスに？最高だな。駅まで歩くのに完璧な天気だよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "At least it's not snow. My son has to go out later, so rain is easier.",
+      "ja": "雪じゃないだけましよ。うちの息子が後で出かけなきゃいけないから、雨の方が楽だわ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "True. How are the teenagers handling the holidays anyway? Mine's still too young to care, but yours must have opinions.",
+      "ja": "確かにね。ところで、ティーンエイジャーの子どもたちは休日をどう過ごしてるの？うちの子はまだ小さすぎて何も分かってないけど、サラのところのお子さんたちは色々言うでしょ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "They just want food and Wi-Fi. Same as every year.",
+      "ja": "ただご飯とWi-Fiがあればいいのよ。毎年同じね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Fair enough. Speaking of news, did you see that thing about the imperial family's allowance?",
+      "ja": "まあそうか。ニュースといえば、皇族費の話を見た？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "The government raised it for the first time in thirty years, right?",
+      "ja": "政府が30年ぶりに引き上げたやつね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. Around thirty percent, I think. First time since nineteen-ninety-four. That's a long time to go without an update.",
+      "ja": "そう。30パーセントくらいだって。1994年以来初めてらしい。そんなに長い間据え置きだったんだね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Prices have gone up for everyone. Makes sense they adjusted it.",
+      "ja": "誰にとっても物価が上がってるんだから、調整するのは当然でしょ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I suppose. Wish my salary went up like that automatically.",
+      "ja": "まあね。僕の給料もそんな風に自動で上がってくれたらいいんだけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Keep dreaming.",
+      "ja": "夢見るのは勝手だけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. Also, I read something weird about the navy. Apparently, it's going to shrink by fifteen percent over the next decade because they're betting on drones.",
+      "ja": "そうだよね。あと、海上自衛隊についての変な記事を読んだんだ。ドローンに賭けてるから、今後10年で15%も縮小するらしいよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Fewer people, more machines. It's happening everywhere, not just the military.",
+      "ja": "人は減って、機械が増える。軍隊だけじゃなくて、どこでも起きてることよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, exactly. That's not going to change at my office either. We're getting more automated software, and honestly, half the time nobody knows how to use it.",
+      "ja": "うん、まさにね。うちの会社でもそれは変わらないよ。新しい自動化ソフトが入ってきたけど、正直言って半分くらいの人が使いこなせてないからね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Just don't click the wrong buttons.",
+      "ja": "変なボタンを押さないことね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I try not to. Oh, by the way, did you see that video of the hip-hop dancing granny doing the 'Rice Dance'?",
+      "ja": "気を付けてるよ。あ、そうそう、ヒップホップダンスを踊るおばあちゃんの「ライスダンス」の動画って見た？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "The trio of grandmothers? Yes, I saw it. They looked like they were having fun.",
+      "ja": "おばあちゃん3人組のやつ？見たわよ。楽しそうにしてたわね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "They had way more energy than me on a Monday morning. Or any morning, really.",
+      "ja": "月曜の朝の僕より、いやどの朝の僕より全然元気だったよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Well, you need more coffee.",
+      "ja": "まあ、もっとコーヒーを飲みなさいってことよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Already on my second cup. Speaking of the news, I saw this word in an article earlier today—attrition. What does that actually mean in this context?",
+      "ja": "もう2杯目だよ。そういえばさっきの記事で「attrition」っていう単語を見かけたんだけど、この文脈だとどういう意味なの？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It just means a gradual reduction in numbers, like when people leave a company or organization and aren't replaced right away.",
+      "ja": "人員などが自然に減ることよ。人が会社や組織を辞めて、すぐに補充されないときなんかによく使われるわ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, okay. So like people retiring and nobody fills the desk. Makes sense for the navy thing, too.",
+      "ja": "あー、なるほどね。定年退職して誰もその席を埋めないみたいな感じか。自衛隊の話にも当てはまるわけだ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Exactly.",
+      "ja": "その通りよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Well, we'd better get to our desks before our own numbers drop from exhaustion.",
+      "ja": "さて、疲労で僕らの人数が減っちゃう前に、自分のデスクに戻らないとね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Good luck with the rain on the way up.",
+      "ja": "途中の雨に気をつけてね。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Overcast",
+      "temp_max": 7.1,
+      "temp_min": 1.3,
+      "rain_probability": 84
+    },
+    "news": [
+      {
+        "title": "Japan raises imperial family's private allowance for 1st time in 30 years",
+        "summary": "A Japanese government council decided Monday to raise the annual private allowance for Emperor Naruhito's family and his parents, Emperor Emeritus Akihito and Empress Emerita Michiko, by around…",
+        "link": "https://japantoday.com/category/national/japan-raises-imperial-family%27s-private-allowance-for-1st-time-in-30-yrs"
+      },
+      {
+        "title": "Japan's navy is set to shrink. Can drones fill the gap?",
+        "summary": "Japan is pouring record sums into its military, yet its navy is set to shrink by about 15% over the next decade, as Tokyo bets on drones to…",
+        "link": "https://japantoday.com/category/national/analysis-japan%27s-navy-is-set-to-shrink.-can-drones-fill-the-gap"
+      },
+      {
+        "title": "Japan’s hip-hop dancing granny shows off her moves in new 'Rice Dance' video",
+        "summary": "Last year, we were blown away by a trio of grandmothers who showed off some impressive hip-hop moves as they danced to the title track from Bruno Mars’…",
+        "link": "https://japantoday.com/category/features/japans-hip-hop-dancing-granny-shows-off-her-moves-in-new-rice-dance-video"
+      }
+    ],
+    "wikipedia": null
+  }
+}
