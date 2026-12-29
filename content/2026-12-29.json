@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T02:08:45.804936+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. December 29th already.",
+      "ja": "おはようございます、サラさん。もう12月29日ですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. Yeah, end of the year. You survived.",
+      "ja": "おはよう。そうね、もう年末だね。乗り切ったね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Barely. I need this coffee so bad. The baby was up three times last night.",
+      "ja": "やっとこさ、って感じです。このコーヒーが本当に必要なんです。昨日の夜、子どもが3回も起きちゃって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "At eighteen months, they still do that. Drink your coffee.",
+      "ja": "1歳半だと、まだそんなものよ。コーヒー飲みなさい。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Thanks. Oh, welcome to The Daily Tanu-chan Show, everyone. Cold out there today.",
+      "ja": "ありがとうございます。あ、皆さん、デイリー・タヌちゃん・ショーへようこそ。今日は外が寒いですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Clear sky, though. It's eleven degrees for the high, but going down to one degree tonight.",
+      "ja": "でも快晴よ。最高気温は11度だけど、今夜は1度まで下がるみたい。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "One degree? Ugh. I'm staying inside. Did you see the news this morning?",
+      "ja": "1度ですか？うわあ。もう家から出ません。今朝のニュース、見ました？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Which one? The kanji thing or the art discovery?",
+      "ja": "どれのこと？漢字の話それとも美術品の発見の話？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "The kanji one. One character having five different pronunciations. That's just mean for learners. It's totally *capacious*... wait, is that the right word?",
+      "ja": "漢字のやつです。1つの文字に5つも読み方があるなんて。学習者にとってはひどい話ですよ。あれは完全に…待って、その単語であってるかな？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "No, capacious means having a lot of space. You mean capricious.",
+      "ja": "ううん、「capacious」は容量が大きいっていう意味よ。「capricious」でしょ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right, capricious. Meaning unpredictable. Kanji is definitely capricious.",
+      "ja": "そう、capricious。予測できないって意味ですね。漢字はまさに気まぐれ（capricious）です。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's just how the language developed. You get used to it.",
+      "ja": "そういうふうに言葉が発達しただけよ。慣れるものよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I guess. My kid's going to have a hard time with school. That's a few years away, but I worry.",
+      "ja": "そうですね。うちの子も学校で苦労するだろうな。まだ何年も先の話ですけど、心配です。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You're worrying about elementary school when they're eighteen months old?",
+      "ja": "1歳半の子なのに、もう小学校の心配してるの？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Time flies, right? Anyway, what about that ukiyoe painting they found? The one with the twenty-six courtesans.",
+      "ja": "あっという間に大きくなりますよ。それはそうと、見つかったっていう浮世絵の話はどうですか？遊女が26人描かれているやつ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Long-lost painting rediscovery. It puts ukiyoe back in the international spotlight. Pretty cool.",
+      "ja": "行方不明になっていた絵画の再発見ね。浮世絵が再び国際的な注目を集めるきっかけになるわね。なかなか素敵よ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I read that and thought of your garden. You know, things hidden away and then popping up.",
+      "ja": "それを読んで、サラさんの庭を思い出したんです。ほら、隠れていたものがひょっこり出てくる感じが。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "My garden isn't a lost art piece. It's just winter cabbages and some stubborn spinach.",
+      "ja": "私の庭は失われた美術品じゃないわよ。冬キャベツと、あとちょっとしぶといほうれん草があるだけ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Are they surviving the cold?",
+      "ja": "寒さに耐えられてます？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Barely. Same as us. There was also that government panel report about foreign residents, wasn't there?",
+      "ja": "どうにかね。私たちと同じよ。そういえば、外国人住民に関する政府のパネル報告もあったわね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, right. They want to keep the increase manageable for society. Honestly, I read stuff like that and think, 'That's not going to change at my office anytime soon.' We're still using fax machines.",
+      "ja": "ああ、そうでしたね。社会が対応できるペースに抑えたいっていう。正直、そういうニュースを読むと「うちの会社じゃ当分何も変わらないな」って思っちゃいます。まだファックス使ってますからね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Policy takes time. Companies take even longer.",
+      "ja": "政策には時間がかかるものよ。会社ならなおさらね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That's a very calm way to look at it. My office just panics when things change.",
+      "ja": "すごく落ち着いた見方ですね。僕の職場なんて、何か変わるだけでパニックですよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Panic doesn't help the work get done.",
+      "ja": "パニックになっても仕事は進まないでしょ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "True. I need another sip of this coffee. Well, we've got a busy day ahead.",
+      "ja": "確かに。コーヒーもう一口飲もっと。さて、今日も忙しくなりますね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "We do. Try not to panic about the fax machine today.",
+      "ja": "そうね。今日はファックスのことでパニックにならないように。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I'll try. See you all tomorrow.",
+      "ja": "頑張ります。それではまた明日。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Clear sky",
+      "temp_max": 11.5,
+      "temp_min": 1.3,
+      "rain_probability": 0
+    },
+    "news": [
+      {
+        "title": "One simple kanji character in super-simple Japanese sentence has 5 different pronunciations",
+        "summary": "Most people will tell you that the most difficult thing about learning Japanese is dealing with kanji, the written characters originally imported from China. Not only are there…",
+        "link": "https://japantoday.com/category/features/one-simple-kanji-character-in-super-simple-japanese-sentence-has-5-different-pronunciations"
+      },
+      {
+        "title": "Long-lost painting’s rediscovery puts ukiyoe in international spotlight",
+        "summary": "It’s a chilly day for the ladies in Fukagawa, but none of them seems to mind the cold. The 26 courtesans in the painting are preparing for a…",
+        "link": "https://japantoday.com/category/features/long-lost-paintings-miraculous-rediscovery-puts-ukiyoe-in-international-spotlight"
+      },
+      {
+        "title": "Japan panel urges keeping growth of foreign population manageable",
+        "summary": "A Japanese government panel said Friday the country should explore ways to keep the increase in foreign resident numbers at a pace that can be accommodated by society.…",
+        "link": "https://japantoday.com/category/national/japan-panel-urges-keeping-growth-of-foreign-population-manageable"
+      }
+    ],
+    "wikipedia": null
+  }
+}
