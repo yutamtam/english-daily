@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T00:05:05.223015+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex. Ready for the last stretch of the year?",
+      "ja": "おはよう、アレックス。今年最後の踏ん張り時ね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. Barely. My coffee hasn't kicked in yet.",
+      "ja": "おはようございます、サラ。やっとこさ、って感じです。コーヒーがまだ効いてないんですよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's December 30th, 2026. Welcome to The Daily Tanu-chan Show.",
+      "ja": "2026年12月30日です。「ザ・デイリー・タヌちゃん・ショー」へようこそ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right, December 30th. How is it already almost over?",
+      "ja": "そうか、もう12月30日か。どうしてこう、あっという間に終わっちゃうんでしょうね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's what happens every year. Did you look outside?",
+      "ja": "毎年そんなものよ。外見た？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Just from the train. It's partly cloudy in Tokyo. Looks cold. Nine degrees or something.",
+      "ja": "電車の中からだけですけど。東京は曇りがちですね。寒そう。9度とか言ってたかな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "High of 9.3, low of 1.6. No rain, though. Zero percent.",
+      "ja": "最高9.3度で最低1.6度ね。でも雨はないみたい。降水確率ゼロパーセント。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Well, that's good. Walking to the station with the baby in a stroller is hard enough when it's just cold.",
+      "ja": "それは良かった。ただでさえ寒いのに、ベビーカー連れて駅まで歩くだけでも一苦労ですから。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "How's the little one sleeping these days? Or are you not sleeping?",
+      "ja": "最近、下の子の寝起きはどう？ それとも眠れてないの？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "We're up a lot. I feel like I'm running on fumes.",
+      "ja": "何度も起きてますよ。ガス欠状態で走ってる気分です。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Just wait until they're teenagers. Then they sleep too much, and you still can't get them out of bed.",
+      "ja": "十代になるまで待ってごらん。今度は寝すぎて、それでもベッドから引きずり出せなくなるから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That sounds far away. Anyway, I was checking the news on my phone this morning and saw something about Gucci.",
+      "ja": "それはまだずっと先の話ですね。とにかく、今朝スマホでニュースを見てたら、グッチの話題が出てたんです。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Gucci? You? That's new.",
+      "ja": "グッチ？ あなたが？ それは珍しいね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Not for me! I buy everything at Uniqlo, usually on sale. But they made a Japanese-style owl fan.",
+      "ja": "僕が買うわけないじゃないですか！ いつもユニクロですし、しかも大体セールの時です。でも、日本風のフクロウの扇子を作ったらしくて。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "An owl fan. Sounds cute.",
+      "ja": "フクロウの扇子。可愛らしいじゃない。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "It is. But the article said it was bafflingly expensive.",
+      "ja": "そうなんですよ。でも記事には「バッフリングに高価」って書いてあって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Baffling? That just means confusing or hard to understand. Like, the price makes no sense.",
+      "ja": "バッフィング？ それは、まごつくとか、理解し難いって意味よ。つまり、値段が意味不明ってことね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, baffling. Right. Exactly—the price made zero sense to me. Who pays that much for a fan?",
+      "ja": "ああ、バッフィングね。なるほど。まさに、全然理解できない値段でしたよ。扇子にそんな出す人いるんですかね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "People with too much money, usually. What else was on the news?",
+      "ja": "お金があり余ってる人たちじゃないの。他にはどんなニュースがあったの？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "There was something about foreign residents. A government panel said the growth should be kept manageable.",
+      "ja": "外国籍の住民についての話がありました。政府の有識者会議が、増加ペースをコントロール可能な範囲に抑えるべきだって言ったらしいです。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "I saw that. People are talking about it everywhere now.",
+      "ja": "それ見たわ。今やあちこちでその話をしてるわね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That's not going to change at my office anytime soon. We already have people from all over joining the planning team.",
+      "ja": "僕の職場じゃ、そういう方針が出てもすぐには変わらないでしょうね。企画チームにもすでに色んな国籍の人が入ってきてますし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's just the reality of how things are moving. You can't just pause the world.",
+      "ja": "それが今の世の中の現実なんだから仕方ないわよ。世界を一時停止させるわけにはいかないんだから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "True. And speaking of things you can't pause, look at the weather up north. Heavy snow canceled over two hundred flights.",
+      "ja": "確かに。停止できないと言えば、北の方の天気を見てくださいよ。大雪で200便以上が欠航になったって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Right. A severe blizzard alert. People trying to travel for New Year's must be having a terrible time.",
+      "ja": "そうね。暴風雪警報も出てたし。お正月の帰省ラッシュの人は大変でしょうね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I'm glad we're just staying home. Though my parents want us to visit, and the idea of dragging a baby through a snowstorm sounds like a nightmare.",
+      "ja": "家にじっとしていられるだけで良かったです。両親はこっちに来いって言ってるけど、こんな大雪の中を赤ん坊連れて移動するなんて悪夢でしかないですよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Just tell them no. They'll understand.",
+      "ja": "「行かない」って言えばいいのよ。向こうもわかるから。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Easier said than done, Sarah. My mother knows how to make me feel guilty over a phone call.",
+      "ja": "言うは易しですよ、サラ。うちの母親なんて、電話一本で僕に罪悪感を抱かせる名人なんですから。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Mothers have that superpower. Well, we've got a busy day ahead before the holiday actually starts tomorrow.",
+      "ja": "母親にはそういう特殊能力があるのよ。さて、明日から本格的な休みに入る前に、今日はやるべきことが山積みね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. One more coffee, then back to the desk. Thanks for listening, everyone.",
+      "ja": "ですね。もう一杯コーヒー飲んでから、デスクに戻ります。皆さん、聴いてくれてありがとうございました。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Have a good Tuesday.",
+      "ja": "良い火曜日を。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Partly cloudy",
+      "temp_max": 9.3,
+      "temp_min": 1.6,
+      "rain_probability": 0
+    },
+    "news": [
+      {
+        "title": "Gucci’s Japanese-style 'owl fan' is kind of cute, and also baffling expensive",
+        "summary": "As someone who buys most of his clothing at always-affordable Uniqlo, and usually when there’s a sale going on, I have to admit that some of the finer…",
+        "link": "https://japantoday.com/category/features/guccis-japanese-style-owl-fan-is-kind-of-cute-and-also-baffling-expensive"
+      },
+      {
+        "title": "Japan panel urges keeping growth of foreign population manageable",
+        "summary": "A Japanese government panel said Friday the country should explore ways to keep the increase in foreign resident numbers at a pace that can be accommodated by society.…",
+        "link": "https://japantoday.com/category/national/japan-panel-urges-keeping-growth-of-foreign-population-manageable"
+      },
+      {
+        "title": "Snow disrupts Japan air travel; over 200 flights canceled",
+        "summary": "Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday, as officials issued a severe blizzard alert in the north.\nThe landscape was blanketed…",
+        "link": "https://japantoday.com/category/national/snow-disrupts-japan-air-travel-over-200-flights-scrapped"
+      }
+    ],
+    "wikipedia": null
+  }
+}
