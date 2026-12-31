@@ -1,0 +1,144 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T23:58:26.348757+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. Welcome back to The Daily Tanu-chan Show. It's December 31st.",
+      "ja": "おはようございます。「デイリー・タヌちゃん・ショー」へようこそ。12月31日です。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning, Alex. Last day of the year.",
+      "ja": "おはよう、アレックス。今年最後の日だね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. I needed this coffee so bad this morning. Did you check the weather outside?",
+      "ja": "うん。今朝はこのコーヒーがどうしても必要だったよ。外の天気見た？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Just a light drizzle. It's cold, around one degree right now, and it's not going up much.",
+      "ja": "小雨が降ってるね。寒いよ、今1度くらいで、あんまり気温も上がらないみたい。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "One degree? Ugh. And ninety-six percent chance of rain all day. That's just great for New Year's Eve.",
+      "ja": "1度？うわ。しかも終日降水確率96％だって。大晦日にぴったりの天気だね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "At least you're not out there walking in it. Did you see the news this morning?",
+      "ja": "少なくとも外を歩き回るわけじゃないし。今朝のニュース見た？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I saw something about Mount Fuji. They called the scientists 'doctors' monitoring its vital signs.",
+      "ja": "富士山のニュースを見たよ。科学者のことをバイタルサインを監視する「医者」って呼んでた。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Right. A volcanologist compared it to caring for a patient who could fall ill at any time.",
+      "ja": "そう。ある火山学者が、いつ病気になるかわからない患者の世話をするようなものだって例えてたね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That sounds stressful. I wouldn't want that job. One mistake and everybody knows.",
+      "ja": "それってストレス溜まりそうだなあ。そんな仕事やりたくないよ。失敗したら全員に知られちゃうし。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Somebody has to do it. Speaking of animals, did you see the one about Punch the monkey in Chiba?",
+      "ja": "誰かがやらないといけないからね。動物といえば、千葉のサル、パンチのニュース見た？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Oh, the monkey that passed away earlier this month? They're holding a memorial service in February.",
+      "ja": "あぁ、今月初めに亡くなったサル？2月に追悼式をするんだってね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Yeah. Apparently, a lot of people in the city really loved him.",
+      "ja": "そう。市内のたくさんの人にすごく愛されてたみたい。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "It's nice that people care like that. By the way, I saw another news article about a long-lost painting rediscovery. It put ukiyoe in the international spotlight.",
+      "ja": "みんなそんな風に気にかけてくれるなんて素敵だね。そういえば、行方不明になっていた絵画が再発見されて、浮世絵が国際的な注目を集めているっていうニュースもあったよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Ah, the one with the twenty-six courtesans in Fukagawa preparing for the cold day?",
+      "ja": "ああ、深川で寒い日に備える26人の遊女が描かれたやつね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Courtesans? What does that word mean? I keep seeing it in art articles.",
+      "ja": "コーティザン？その言葉どういう意味？美術の記事でよく見るんだけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It basically means high-class prostitutes or female entertainers from that era.",
+      "ja": "要するに、その時代の高級遊女とか女性の芸者仲間のことだよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, got it. Thanks. Well, it's a chilly day, and honestly, all I can think about today is getting a heavy, rich bowl of ramen tonight.",
+      "ja": "あぁ、なるほど。ありがとう。それにしても寒い日だし、正直今日の頭の中は、今夜こってりしたラーメンを食べることでいっぱいだよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "On New Year's Eve? Most people eat Toshikoshi soba.",
+      "ja": "大晦日に？たいていの人は年越しそばを食べるけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I know, I know. But a rich tonkotsu broth sounds way better than noodles in clear soup when it's one degree outside.",
+      "ja": "わかってるよ。でも外が1度なんだから、透明なスープの麺より、こってりした豚骨スープのほうが絶対おいしそうだよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Fair enough. Just don't tell your mother-in-law.",
+      "ja": "まあね。お義母さんには言わないでおきなさいよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Definitely not. Anyway, we should probably wrap this up and get ready for the last workday—well, not workday for most, but you know.",
+      "ja": "絶対に言わないよ。とにかく、そろそろ終わにして、最後の仕事の日……まあほとんどの人は休みか、まあいいか。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Have a good day, everyone. Stay warm.",
+      "ja": "皆さん、良い一日を。暖かくしてね。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Light drizzle",
+      "temp_max": 14.9,
+      "temp_min": 1.0,
+      "rain_probability": 96
+    },
+    "news": [
+      {
+        "title": "Mount Fuji 'doctors' monitor the volcano's vital signs",
+        "summary": "Watching over Mount Fuji is like caring for a patient who could fall ill at any time, says volcanologist Mitsuhiro Yoshimoto: miss the warning signs, and the consequences…",
+        "link": "https://japantoday.com/category/national/mount-fuji%27s-%27doctors%27-monitor-the-volcano%27s-vital-signs"
+      },
+      {
+        "title": "Memorial service for beloved monkey Punch planned for February",
+        "summary": "A city in Chiba Prefecture on Monday said it would hold a memorial service in February for the beloved monkey Punch, which died earlier this month after going…",
+        "link": "https://japantoday.com/category/national/City-in-Chiba-Prefecture-to-hold-memorial-service-for-beloved-monkey-Punch"
+      },
+      {
+        "title": "Long-lost painting’s rediscovery puts ukiyoe in international spotlight",
+        "summary": "It’s a chilly day for the ladies in Fukagawa, but none of them seems to mind the cold. The 26 courtesans in the painting are preparing for a…",
+        "link": "https://japantoday.com/category/features/long-lost-paintings-miraculous-rediscovery-puts-ukiyoe-in-international-spotlight"
+      }
+    ],
+    "wikipedia": null
+  }
+}
