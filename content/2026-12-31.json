@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T00:18:05.151690+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning, Sarah. Welcome to The Daily Tanu-chan Show. It's December 31st, 2026. Can you believe it's the last day of the year?",
+      "ja": "おはようございます、サラさん。ザ・デイリー・タヌちゃん・ショーへようこそ。2026年12月31日です。もう大晦日なんて信じられますか？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. And yes, it always comes around fast. You got your coffee?",
+      "ja": "おはよう。そうね、いつもあっという間だわ。コーヒーは持ったの？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Barely survived without it this morning. It's pouring outside, right? Took me forever to get to the station.",
+      "ja": "今朝はなしでは生き残れないところでした。外は土砂降りですよね？駅に着くまでものすごく時間がかかりましたよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It's moderate rain, and pretty cold too. High of about nine degrees, low down near two. Winter's definitely here.",
+      "ja": "雨はそこそこ降ってるし、かなり寒いね。最高気温が9度くらいで、最低は2度近くまで下がる。すっかり冬だね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Two degrees... no wonder my hands were freezing. My kid kept trying to grab my umbrella on the way out, too. Absolute chaos.",
+      "ja": "2度ですか……そりゃ手が凍えるわけだ。出がけにうちの子が傘を引っ張ろうとしてさ、もう大混乱でしたよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Toddlers love umbrellas. They think they're toys.",
+      "ja": "小さい子は傘が好きだからね。おもちゃだと思ってるのよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, a very dangerous toy. Anyway, I was looking at the news this morning while my coffee brewed, and saw some wild stuff happening up north. Heavy snow canceled over two hundred flights on Saturday.",
+      "ja": "ええ、とっても危険なおもちゃです。とにかく、今朝コーヒーを淹れながらニュースを見てたら、北の方ですごいことになってるのを見かけましたよ。大雪で土曜日に200便以上が欠航になったって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "At the end of the year, too. That's a nightmare for anyone trying to travel.",
+      "ja": "それも年末にね。移動しようとしてる人たちにとっては悪夢だわ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Seriously. And speaking of travel, train stations are packed with people heading back to their hometowns. I read about a designer named Keisuke Unosawa, too. The headline said he makes the ordinary extraordinary. What does that mean anyway?",
+      "ja": "ほんとに。移動といえば、駅は実家に帰る人たちですごい混雑みたいですね。それと、鵜沢圭祐さんっていうデザイナーの記事も読みましたよ。見出しに「日常を非凡にする」って書いてあったんですけど、これってどういう意味なんですかね？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It just means he takes normal, everyday things and designs them in a way that makes you look twice. Like he elevates simple objects into something special.",
+      "ja": "普通の何気ないものを取り上げて、二度見したくなるようなデザインにするってことよ。単純な物を特別なものに引き上げる感じね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Elevates... oh, like makes it better or more impressive?",
+      "ja": "引き上げる……あぁ、より良くしたり印象的にしたりするってことですか？"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Exactly. You got it.",
+      "ja": "その通り。よく分かったね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Nice. I wish I could elevate my desk at the office. It's just a mountain of paper right now.",
+      "ja": "よかった。会社の自分の机も引き上げられたらいいんですけどね。今はただの書類の山ですよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's just year-end paperwork. Everyone's desk looks like that right now.",
+      "ja": "それはただの年末の書類仕事でしょ。今みんなあんな感じよ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I guess so. Are you doing anything special tonight? We're probably just staying home, eating soba noodles, and watching TV with the baby asleep.",
+      "ja": "まあそうですよね。今夜は何か特別なことするんですか？うちは家でのんびり蕎麦でも食べて、子供が寝てからテレビでも見るくらいですけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Quiet night in sounds pretty good. My kids are teenagers now, so they'll probably stay up way past midnight, but I'll be in bed early.",
+      "ja": "家で静かに過ごすのも悪くないわよ。うちの子たちはもう十代だから、きっと深夜過ぎまで起きてるだろうけど、私は早めに寝るつもり。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "That sounds nice, actually. Well, let's hope the rain stops by tomorrow so people can start the new year right.",
+      "ja": "それもいいですね。まあ、みんなが気持ちよく新年を迎えられるように、明日までには雨が止むといいですね。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It usually clears up on New Year's Day. It'll be fine.",
+      "ja": "元日は大体晴れるものよ。大丈夫よ。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Moderate rain",
+      "temp_max": 9.2,
+      "temp_min": 2.5,
+      "rain_probability": 71
+    },
+    "news": [
+      {
+        "title": "Making the ordinary extraordinary with Keisuke Unosawa",
+        "summary": "The story of Keisuke Unosawa’s design career is far from ordinary. You won’t find skills developed at a prestigious design school or an expensive intern program abroad; there…",
+        "link": "https://japantoday.com/category/features/making-the-ordinary-extraordinary-with-keisuke-unosawa"
+      },
+      {
+        "title": "Snow disrupts Japan air travel; over 200 flights canceled",
+        "summary": "Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday, as officials issued a severe blizzard alert in the north.\nThe landscape was blanketed…",
+        "link": "https://japantoday.com/category/national/snow-disrupts-japan-air-travel-over-200-flights-scrapped"
+      },
+      {
+        "title": "Year-end rush of hometown, vacation travelers in full swing in Japan",
+        "summary": "The rush of travelers returning to their hometowns or heading off for vacations in Japan and abroad during the year-end holiday season began Saturday, with major train stations…",
+        "link": "https://japantoday.com/category/national/year-end-rush-of-hometown-vacation-travelers-in-full-swing-in-japan"
+      }
+    ],
+    "wikipedia": null
+  }
+}
