@@ -1,0 +1,129 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:27:01.284088+00:00",
+  "vocab_level": 3,
+  "script": [
+    {
+      "speaker": "Alex",
+      "text": "Morning. Welcome back to The Daily Tanu-chan Show. It's January 2nd, 2027.",
+      "ja": "おはようございます。「デイリー・タヌちゃん・ショー」へようこそ。2027年1月2日です。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Morning. Still feels like New Year's Day, doesn't it?",
+      "ja": "おはよう。まだ元日みたいな気分だね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah. My coffee machine is already working overtime. I need two cups just to realize what year it is.",
+      "ja": "うん。コーヒーメーカーがすでにフル稼働だよ。何年だっけって気づくのに2杯は必要だな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "You'll get used to it by next week. It's clear outside today, by the way. High of about nine degrees, low dropping below zero.",
+      "ja": "来週には慣れるよ。そういえば、外は晴れてる。最高気温が9度くらいで、最低は氷点下になるね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Freezing. I'm staying inside as much as I can. Though my kid wakes up early anyway, so winter or summer doesn't change my morning routine.",
+      "ja": "凍える寒さだな。できるだけ家の中にいたいよ。まあ、うちの子はどっちにしろ朝早く起きるから、冬でも夏でも朝のルーティンは変わらないけどさ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "At least toddlers don't care about the calendar. They just want breakfast.",
+      "ja": "幼児はカレンダーなんて気にしないからね。ただ朝ごはんが欲しいだけ。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Exactly. Did you see the news about Harajuku? Apparently, there's some big steampunk event coming up.",
+      "ja": "その通り。原宿のニュース見た？なんか、大きなスチームパンクのイベントがあるらしいよ。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Oh, the Victorian industrial fashion thing? I saw that. It's quite elaborate.",
+      "ja": "ああ、あのビクトリア朝の工業的なファッションのやつ？見たよ。かなり凝ってるよね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Yeah, people put a lot of work into those outfits. I wouldn't wear one to the office, though. My boss would have questions.",
+      "ja": "うん、みんなあの衣装にすごい気合入れてるよね。でもオフィスには着て行かないけどさ。上司になんか言われそう。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "That's probably a safe choice.",
+      "ja": "それは無難なところだね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "And there was something about the Senkaku Islands too. Coast guard ships spotted again. Seems like that happens almost every day now.",
+      "ja": "あと、尖閣諸島の話もあったね。また海上保安庁の船が確認されたって。もうほとんど毎日起きてることみたいだな。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Three hundred and fifty-eight days last year, the report said. Hard to call it news when it's just routine.",
+      "ja": "去年は358日だって、ニュースにあったね。毎日のことになると、もうニュースって呼べない気もするけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Right. It's just a status report at this point. Oh, and the volcano alert in Gunma went up to level two near Mount Motoshirane.",
+      "ja": "そうそう。もはや現状報告って感じだよね。あ、あと群馬のほうで、本白根山の火山の警戒レベルが2に上がったんだって。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "Near the hot springs, right? Kusatsu area. That might affect the tourists.",
+      "ja": "温泉の近くだよね、草津の方。観光客に影響が出ないといいけど。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I hope so. My friend was talking about going there next week. Wait, what does preemptive mean? I saw that word on a travel blog earlier.",
+      "ja": "そうだといいけど。友達が来週そこに行こうかって話してたんだ。待って、preemptiveってどういう意味？さっき旅行ブログでその単語を見たんだけど。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "It means doing something first to stop something else from happening. Like booking a hotel early so it doesn't sell out.",
+      "ja": "何か他のことが起きる前に、先手を打って行動するってことだよ。満室にならないように早めにホテルを予約するとかね。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Ah, like a preemptive cancellation if the volcano acts up. Got it. Thanks.",
+      "ja": "なるほど、火山が活発になったら先手を打ってキャンセルするとかそういう感じね。分かった。ありがとう。"
+    },
+    {
+      "speaker": "Sarah",
+      "text": "No problem. Anyway, hope everyone stays warm today. Grab that second cup of coffee, Alex.",
+      "ja": "どういたしまして。とにかく、みんな今日は暖かくしてね。2杯目のコーヒー飲みなよ、アレックス。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Way ahead of you. See you tomorrow.",
+      "ja": "もうとっくに飲んでるよ。また明日。"
+    }
+  ],
+  "sources": {
+    "weather": {
+      "location": "Tokyo",
+      "description": "Clear sky",
+      "temp_max": 9.1,
+      "temp_min": -0.6,
+      "rain_probability": 0
+    },
+    "news": [
+      {
+        "title": "Two-day event will bring unique Japan-inspired steampunk style to Harajuku",
+        "summary": "While the steampunk style generally incorporates 19th century industrial technology and Victorian aesthetics, Japan’s largest steampunk event, Steam Garden, showcases the fashion with its own unique twist. Drawing…",
+        "link": "https://japantoday.com/category/features/two-day-event-will-bring-unique-japan-inspired-steampunk-style-to-harajuku"
+      },
+      {
+        "title": "Sightings of Chinese ships near Senkakus hit record-high 358 days in 2026",
+        "summary": "Chinese coast guard vessels were spotted near the Japanese-controlled Senkaku Islands in the East China Sea on Thursday for the 358th day in 2026, surpassing last year's annual…",
+        "link": "https://japantoday.com/category/national/update1-sightings-of-chinese-ships-near-senkakus-hit-record-high-358-days-in-2026"
+      },
+      {
+        "title": "Volcanic alert raised for mountain near hot springs in Gunma",
+        "summary": "The Japanese weather agency on Thursday raised the volcanic alert level for Mount Motoshirane, located near famous hot spring resorts northwest of Tokyo, to 2 on a scale…",
+        "link": "https://japantoday.com/category/national/update1-volcanic-alert-raised-for-mountain-near-hot-springs-northwest-of-tokyo"
+      }
+    ],
+    "wikipedia": null
+  }
+}
